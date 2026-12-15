@@ -2,1028 +2,824 @@
   "schema_version": 1,
   "repository": "https://github.com/Littleangel-mm/pddabb",
   "release_tag": "template-resources-v1",
+  "prompt_version": "short-key-dialogue-v1",
   "skill": "https://github.com/dayuanlog/xycut-huabu/tree/main/xycut-huabu-skill",
-  "template_index": "https://raw.githubusercontent.com/dayuanlog/{REPO.split(\"/\")[1]}/{BRANCH}/templates/index.json",
   "templates": [
     {
-      "slug": "kraft-ranking-voice-9x16",
-      "file": "kraft-ranking-voice-9x16-resources.zip",
-      "sha256": "574210cc97a44f449da2b2331726a0007a8649ea5c79861d4953f84262668b7d",
+      "id": "kraft-ranking-voice-9x16",
+      "name": "从夯到拉排行榜 · 纯配音",
+      "orientation": "portrait",
       "prompt": "prompts/kraft-ranking-voice-9x16.txt",
       "manifest": "manifests/kraft-ranking-voice-9x16.json",
-      "bytes": 3013461,
-      "orientation": "portrait",
-      "name": "从夯到拉排行榜 · 纯配音"
+      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/kraft-ranking-voice-9x16-resources.zip"
     },
     {
-      "slug": "coffee-blue-ranking-voice-9x16",
-      "file": "coffee-blue-ranking-voice-9x16-resources.zip",
-      "sha256": "65bd04e745254c05fc19990339bd91540bdce176876949e3aa0b0a8c8b2edb5b",
+      "id": "coffee-blue-ranking-voice-9x16",
+      "name": "瑞幸蓝咖啡榜·从夯到拉 · 纯配音",
+      "orientation": "portrait",
       "prompt": "prompts/coffee-blue-ranking-voice-9x16.txt",
       "manifest": "manifests/coffee-blue-ranking-voice-9x16.json",
-      "bytes": 3262756,
-      "orientation": "portrait",
-      "name": "瑞幸蓝咖啡榜·从夯到拉 · 纯配音"
+      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/coffee-blue-ranking-voice-9x16-resources.zip"
     },
     {
-      "slug": "tech-blueprint-window-9x16",
-      "file": "tech-blueprint-window-9x16-resources.zip",
-      "sha256": "4f2de49595c27535b64a24e9738232a5a84008846053775678592c4ad1c665ce",
+      "id": "tech-blueprint-window-9x16",
+      "name": "技术蓝图 · 人物小窗",
+      "orientation": "portrait",
       "prompt": "prompts/tech-blueprint-window-9x16.txt",
       "manifest": "manifests/tech-blueprint-window-9x16.json",
-      "bytes": 5651521,
-      "orientation": "portrait",
-      "name": "技术蓝图 · 人物小窗"
+      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/tech-blueprint-window-9x16-resources.zip"
     },
     {
-      "slug": "lilac-neon-window-9x16",
-      "file": "lilac-neon-window-9x16-resources.zip",
-      "sha256": "35b974b2ed2dc19e7ef186a808142db7cda1242fe85f4cfa8663a366aa9baff0",
+      "id": "lilac-neon-window-9x16",
+      "name": "淡紫荧光 · 人物小窗",
+      "orientation": "portrait",
       "prompt": "prompts/lilac-neon-window-9x16.txt",
       "manifest": "manifests/lilac-neon-window-9x16.json",
-      "bytes": 4450478,
-      "orientation": "portrait",
-      "name": "淡紫荧光 · 人物小窗"
+      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/lilac-neon-window-9x16-resources.zip"
     },
     {
-      "slug": "navy-pink-presenter-9x16",
-      "file": "navy-pink-presenter-9x16-resources.zip",
-      "sha256": "70c56532ee84894ca93f4070706367b77d6d15d90cab43c88a70757515c85912",
+      "id": "navy-pink-presenter-9x16",
+      "name": "藏青亮粉 · 人物主导",
+      "orientation": "portrait",
       "prompt": "prompts/navy-pink-presenter-9x16.txt",
       "manifest": "manifests/navy-pink-presenter-9x16.json",
-      "bytes": 4421564,
-      "orientation": "portrait",
-      "name": "藏青亮粉 · 人物主导"
+      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/navy-pink-presenter-9x16-resources.zip"
     },
     {
-      "slug": "whiteboard-warm-presenter-9x16",
-      "file": "whiteboard-warm-presenter-9x16-resources.zip",
-      "sha256": "97e70a37fed89ed9ee4ba027ba74b0129c937760476433a1272a460273bb35a9",
+      "id": "whiteboard-warm-presenter-9x16",
+      "name": "暖白板 · 人物主导",
+      "orientation": "portrait",
       "prompt": "prompts/whiteboard-warm-presenter-9x16.txt",
       "manifest": "manifests/whiteboard-warm-presenter-9x16.json",
-      "bytes": 7270875,
-      "orientation": "portrait",
-      "name": "暖白板 · 人物主导"
+      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/whiteboard-warm-presenter-9x16-resources.zip"
     },
     {
-      "slug": "pop-fun-presenter-9x16",
-      "file": "pop-fun-presenter-9x16-resources.zip",
-      "sha256": "7d10a9f57a455e4fe1b2e70468b77ceb3c0aabc6d37b6b99db7a669fa607b04d",
+      "id": "pop-fun-presenter-9x16",
+      "name": "活力娱乐 · 人物主导",
+      "orientation": "portrait",
       "prompt": "prompts/pop-fun-presenter-9x16.txt",
       "manifest": "manifests/pop-fun-presenter-9x16.json",
-      "bytes": 5706130,
-      "orientation": "portrait",
-      "name": "活力娱乐 · 人物主导"
+      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/pop-fun-presenter-9x16-resources.zip"
     },
     {
-      "slug": "cyber-matrix-window-16x9",
-      "file": "cyber-matrix-window-16x9-resources.zip",
-      "sha256": "b5b1a5cc67f6f0420eebba057d5c190d96b59f95133cd245afccc64826add628",
+      "id": "cyber-matrix-window-16x9",
+      "name": "赛博矩阵 · 人物小窗",
+      "orientation": "landscape",
       "prompt": "prompts/cyber-matrix-window-16x9.txt",
       "manifest": "manifests/cyber-matrix-window-16x9.json",
-      "bytes": 5193859,
-      "orientation": "landscape",
-      "name": "赛博矩阵 · 人物小窗"
+      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/cyber-matrix-window-16x9-resources.zip"
     },
     {
-      "slug": "neo-brutal-alert-window-16x9",
-      "file": "neo-brutal-alert-window-16x9-resources.zip",
-      "sha256": "ee555d9b93e19392b94e82d4dafefb7c33388d7547667ec405e09b878e1b8d09",
+      "id": "neo-brutal-alert-window-16x9",
+      "name": "新粗野警戒 · 人物小窗",
+      "orientation": "landscape",
       "prompt": "prompts/neo-brutal-alert-window-16x9.txt",
       "manifest": "manifests/neo-brutal-alert-window-16x9.json",
-      "bytes": 4342769,
-      "orientation": "landscape",
-      "name": "新粗野警戒 · 人物小窗"
+      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/neo-brutal-alert-window-16x9-resources.zip"
     },
     {
-      "slug": "blue-grid-paper-window-16x9",
-      "file": "blue-grid-paper-window-16x9-resources.zip",
-      "sha256": "66492e193443c950fa91874ff8814a1768304263fa367ad545ecb1b3680a1b66",
+      "id": "blue-grid-paper-window-16x9",
+      "name": "蓝格手绘贴纸 · 人物小窗",
+      "orientation": "landscape",
       "prompt": "prompts/blue-grid-paper-window-16x9.txt",
       "manifest": "manifests/blue-grid-paper-window-16x9.json",
-      "bytes": 5424252,
-      "orientation": "landscape",
-      "name": "蓝格手绘贴纸 · 人物小窗"
+      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/blue-grid-paper-window-16x9-resources.zip"
     },
     {
-      "slug": "tech-purple-window-9x16",
-      "file": "tech-purple-window-9x16-resources.zip",
-      "sha256": "1228ef98bb9b8f7661c9fcc8270ec2af4ec8f0ebe5a3c47b57d6eb662e4cb14a",
+      "id": "tech-purple-window-9x16",
+      "name": "暗紫科技 · 人物小窗",
+      "orientation": "portrait",
       "prompt": "prompts/tech-purple-window-9x16.txt",
       "manifest": "manifests/tech-purple-window-9x16.json",
-      "bytes": 3883400,
-      "orientation": "portrait",
-      "name": "暗紫科技 · 人物小窗"
+      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/tech-purple-window-9x16-resources.zip"
     },
     {
-      "slug": "tech-blueprint-window-16x9",
-      "file": "tech-blueprint-window-16x9-resources.zip",
-      "sha256": "5f89647f69722ae775b732754430927c8f03f95d22d449458e06b8ef85706a36",
+      "id": "tech-blueprint-window-16x9",
+      "name": "技术蓝图 · 人物小窗",
+      "orientation": "landscape",
       "prompt": "prompts/tech-blueprint-window-16x9.txt",
       "manifest": "manifests/tech-blueprint-window-16x9.json",
-      "bytes": 5216516,
-      "orientation": "landscape",
-      "name": "技术蓝图 · 人物小窗"
+      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/tech-blueprint-window-16x9-resources.zip"
     },
     {
-      "slug": "blue-grid-paper-voice-9x16",
-      "file": "blue-grid-paper-voice-9x16-resources.zip",
-      "sha256": "c204b34c3a6843dc06eff484da532d7067c98ca45888192f12ee8e86a3f1c2c3",
+      "id": "blue-grid-paper-voice-9x16",
+      "name": "蓝格手绘贴纸 · 纯配音",
+      "orientation": "portrait",
       "prompt": "prompts/blue-grid-paper-voice-9x16.txt",
       "manifest": "manifests/blue-grid-paper-voice-9x16.json",
-      "bytes": 3332513,
-      "orientation": "portrait",
-      "name": "蓝格手绘贴纸 · 纯配音"
+      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/blue-grid-paper-voice-9x16-resources.zip"
     },
     {
-      "slug": "blue-grid-paper-voice-16x9",
-      "file": "blue-grid-paper-voice-16x9-resources.zip",
-      "sha256": "b944bcc0bc8d1f365baaebd50ea11e5fe6d89ca4cb8ef7960817e1bdb0606070",
+      "id": "blue-grid-paper-voice-16x9",
+      "name": "蓝格手绘贴纸 · 纯配音",
+      "orientation": "landscape",
       "prompt": "prompts/blue-grid-paper-voice-16x9.txt",
       "manifest": "manifests/blue-grid-paper-voice-16x9.json",
-      "bytes": 3469583,
-      "orientation": "landscape",
-      "name": "蓝格手绘贴纸 · 纯配音"
+      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/blue-grid-paper-voice-16x9-resources.zip"
     },
     {
-      "slug": "ice-blue-soft-shadow-window-16x9",
-      "file": "ice-blue-soft-shadow-window-16x9-resources.zip",
-      "sha256": "347e09a00ebfac6e1f5f53ebe9a07b7c20e92db0d5faf084df3e49d0a2d79fab",
+      "id": "ice-blue-soft-shadow-window-16x9",
+      "name": "冰蓝柔影 · 人物小窗",
+      "orientation": "landscape",
       "prompt": "prompts/ice-blue-soft-shadow-window-16x9.txt",
       "manifest": "manifests/ice-blue-soft-shadow-window-16x9.json",
-      "bytes": 4832366,
-      "orientation": "landscape",
-      "name": "冰蓝柔影 · 人物小窗"
+      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/ice-blue-soft-shadow-window-16x9-resources.zip"
     },
     {
-      "slug": "champagne-elegance-window-9x16",
-      "file": "champagne-elegance-window-9x16-resources.zip",
-      "sha256": "ea8aa45538d5faa9bb14d5fdae93829702016b5a559c2c934fd745bce3facea1",
+      "id": "champagne-elegance-window-9x16",
+      "name": "香槟雅奢 · 人物小窗",
+      "orientation": "portrait",
       "prompt": "prompts/champagne-elegance-window-9x16.txt",
       "manifest": "manifests/champagne-elegance-window-9x16.json",
-      "bytes": 4377791,
-      "orientation": "portrait",
-      "name": "香槟雅奢 · 人物小窗"
+      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/champagne-elegance-window-9x16-resources.zip"
     },
     {
-      "slug": "dusk-purple-paper-window-16x9",
-      "file": "dusk-purple-paper-window-16x9-resources.zip",
-      "sha256": "d1abdec977194543ce26205c24c066732394b1579afcda29bc4c5c46cf138204",
+      "id": "dusk-purple-paper-window-16x9",
+      "name": "暮紫纸艺 · 人物小窗",
+      "orientation": "landscape",
       "prompt": "prompts/dusk-purple-paper-window-16x9.txt",
       "manifest": "manifests/dusk-purple-paper-window-16x9.json",
-      "bytes": 4775715,
-      "orientation": "landscape",
-      "name": "暮紫纸艺 · 人物小窗"
+      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/dusk-purple-paper-window-16x9-resources.zip"
     },
     {
-      "slug": "dusk-purple-paper-voice-16x9",
-      "file": "dusk-purple-paper-voice-16x9-resources.zip",
-      "sha256": "222ce5d6f8f65da3075a79ff3d46bd89b9063da31e3a66a6c99a23e94a0716d9",
+      "id": "dusk-purple-paper-voice-16x9",
+      "name": "暮紫纸艺 · 纯配音",
+      "orientation": "landscape",
       "prompt": "prompts/dusk-purple-paper-voice-16x9.txt",
       "manifest": "manifests/dusk-purple-paper-voice-16x9.json",
-      "bytes": 2848490,
-      "orientation": "landscape",
-      "name": "暮紫纸艺 · 纯配音"
+      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/dusk-purple-paper-voice-16x9-resources.zip"
     },
     {
-      "slug": "dusk-purple-paper-window-9x16",
-      "file": "dusk-purple-paper-window-9x16-resources.zip",
-      "sha256": "a0604e560a9d1ebde780d558f97d221fb0181aea9a74288113c1c4e21d14b199",
+      "id": "dusk-purple-paper-window-9x16",
+      "name": "暮紫纸艺 · 人物小窗",
+      "orientation": "portrait",
       "prompt": "prompts/dusk-purple-paper-window-9x16.txt",
       "manifest": "manifests/dusk-purple-paper-window-9x16.json",
-      "bytes": 4364969,
-      "orientation": "portrait",
-      "name": "暮紫纸艺 · 人物小窗"
+      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/dusk-purple-paper-window-9x16-resources.zip"
     },
     {
-      "slug": "cream-green-window-16x9",
-      "file": "cream-green-window-16x9-resources.zip",
-      "sha256": "2690ff678cfdd521a36cea6e9dc04ab0c76a61f834701451a3beeec4af2ba54f",
+      "id": "cream-green-window-16x9",
+      "name": "奶油绿意 · 人物小窗",
+      "orientation": "landscape",
       "prompt": "prompts/cream-green-window-16x9.txt",
       "manifest": "manifests/cream-green-window-16x9.json",
-      "bytes": 5179102,
-      "orientation": "landscape",
-      "name": "奶油绿意 · 人物小窗"
+      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/cream-green-window-16x9-resources.zip"
     },
     {
-      "slug": "dusk-purple-paper-voice-9x16",
-      "file": "dusk-purple-paper-voice-9x16-resources.zip",
-      "sha256": "0114f467792015bd46a02843417541f64d4d54f9a394923a1b741e3eaf3a7bef",
+      "id": "dusk-purple-paper-voice-9x16",
+      "name": "暮紫纸艺 · 纯配音",
+      "orientation": "portrait",
       "prompt": "prompts/dusk-purple-paper-voice-9x16.txt",
       "manifest": "manifests/dusk-purple-paper-voice-9x16.json",
-      "bytes": 2745534,
-      "orientation": "portrait",
-      "name": "暮紫纸艺 · 纯配音"
+      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/dusk-purple-paper-voice-9x16-resources.zip"
     },
     {
-      "slug": "ice-blue-soft-shadow-window-9x16",
-      "file": "ice-blue-soft-shadow-window-9x16-resources.zip",
-      "sha256": "b10a990c78d4cfd37e50f36389bdc2c794d612b36dc56f79ee5f5576c48157ee",
+      "id": "ice-blue-soft-shadow-window-9x16",
+      "name": "冰蓝柔影 · 人物小窗",
+      "orientation": "portrait",
       "prompt": "prompts/ice-blue-soft-shadow-window-9x16.txt",
       "manifest": "manifests/ice-blue-soft-shadow-window-9x16.json",
-      "bytes": 4450130,
-      "orientation": "portrait",
-      "name": "冰蓝柔影 · 人物小窗"
+      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/ice-blue-soft-shadow-window-9x16-resources.zip"
     },
     {
-      "slug": "ice-blue-soft-shadow-voice-9x16",
-      "file": "ice-blue-soft-shadow-voice-9x16-resources.zip",
-      "sha256": "bf80bf4479f721b5be8259f7f45b6e4db52f9ff68357cd98781d5d7ec8f7621d",
+      "id": "ice-blue-soft-shadow-voice-9x16",
+      "name": "冰蓝柔影 · 纯配音",
+      "orientation": "portrait",
       "prompt": "prompts/ice-blue-soft-shadow-voice-9x16.txt",
       "manifest": "manifests/ice-blue-soft-shadow-voice-9x16.json",
-      "bytes": 2890074,
-      "orientation": "portrait",
-      "name": "冰蓝柔影 · 纯配音"
+      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/ice-blue-soft-shadow-voice-9x16-resources.zip"
     },
     {
-      "slug": "ice-blue-soft-shadow-voice-16x9",
-      "file": "ice-blue-soft-shadow-voice-16x9-resources.zip",
-      "sha256": "53580afe7b9a33d705eb65f7732bbeb8d2848c813ad368b5b315306770d9da24",
+      "id": "ice-blue-soft-shadow-voice-16x9",
+      "name": "冰蓝柔影 · 纯配音",
+      "orientation": "landscape",
       "prompt": "prompts/ice-blue-soft-shadow-voice-16x9.txt",
       "manifest": "manifests/ice-blue-soft-shadow-voice-16x9.json",
-      "bytes": 3031569,
-      "orientation": "landscape",
-      "name": "冰蓝柔影 · 纯配音"
+      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/ice-blue-soft-shadow-voice-16x9-resources.zip"
     },
     {
-      "slug": "cream-green-voice-9x16",
-      "file": "cream-green-voice-9x16-resources.zip",
-      "sha256": "7cfa2995368670d06a0726673d35638d5db900b1324b1c04566178be60305107",
+      "id": "cream-green-voice-9x16",
+      "name": "奶油绿意 · 纯配音",
+      "orientation": "portrait",
       "prompt": "prompts/cream-green-voice-9x16.txt",
       "manifest": "manifests/cream-green-voice-9x16.json",
-      "bytes": 3317562,
-      "orientation": "portrait",
-      "name": "奶油绿意 · 纯配音"
+      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/cream-green-voice-9x16-resources.zip"
     },
     {
-      "slug": "cream-green-voice-16x9",
-      "file": "cream-green-voice-16x9-resources.zip",
-      "sha256": "1d42fd8f07bb0b8448facb22104f3caaf1caa961c0eb05b2c1beca00448f7ad1",
+      "id": "cream-green-voice-16x9",
+      "name": "奶油绿意 · 纯配音",
+      "orientation": "landscape",
       "prompt": "prompts/cream-green-voice-16x9.txt",
       "manifest": "manifests/cream-green-voice-16x9.json",
-      "bytes": 3188345,
-      "orientation": "landscape",
-      "name": "奶油绿意 · 纯配音"
+      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/cream-green-voice-16x9-resources.zip"
     },
     {
-      "slug": "concrete-annotation-voice-16x9",
-      "file": "concrete-annotation-voice-16x9-resources.zip",
-      "sha256": "e7a2cf8044dd371ef661d3443a0e1263798531c3d04f7e3bf72f85e11ccb7b48",
+      "id": "concrete-annotation-voice-16x9",
+      "name": "水泥批注 · 纯配音",
+      "orientation": "landscape",
       "prompt": "prompts/concrete-annotation-voice-16x9.txt",
       "manifest": "manifests/concrete-annotation-voice-16x9.json",
-      "bytes": 2903040,
-      "orientation": "landscape",
-      "name": "水泥批注 · 纯配音"
+      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/concrete-annotation-voice-16x9-resources.zip"
     },
     {
-      "slug": "concrete-annotation-window-16x9",
-      "file": "concrete-annotation-window-16x9-resources.zip",
-      "sha256": "505cec419fde043ab0aadfb3239102ad67e60f04373cfdc40d21a4ee397a1052",
+      "id": "concrete-annotation-window-16x9",
+      "name": "水泥批注 · 人物小窗",
+      "orientation": "landscape",
       "prompt": "prompts/concrete-annotation-window-16x9.txt",
       "manifest": "manifests/concrete-annotation-window-16x9.json",
-      "bytes": 4361479,
-      "orientation": "landscape",
-      "name": "水泥批注 · 人物小窗"
+      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/concrete-annotation-window-16x9-resources.zip"
     },
     {
-      "slug": "champagne-elegance-voice-16x9",
-      "file": "champagne-elegance-voice-16x9-resources.zip",
-      "sha256": "bbd78672b47702dcd78a99b7aadbbae12bc4b16ed3cabcc0199fdc7dab8f9702",
+      "id": "champagne-elegance-voice-16x9",
+      "name": "香槟雅奢 · 纯配音",
+      "orientation": "landscape",
       "prompt": "prompts/champagne-elegance-voice-16x9.txt",
       "manifest": "manifests/champagne-elegance-voice-16x9.json",
-      "bytes": 2852789,
-      "orientation": "landscape",
-      "name": "香槟雅奢 · 纯配音"
+      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/champagne-elegance-voice-16x9-resources.zip"
     },
     {
-      "slug": "champagne-elegance-window-16x9",
-      "file": "champagne-elegance-window-16x9-resources.zip",
-      "sha256": "f5025a6c97ebd1706c3de0ed2a673086dfc73e031364afd5ba8969982d099c93",
+      "id": "champagne-elegance-window-16x9",
+      "name": "香槟雅奢 · 人物小窗",
+      "orientation": "landscape",
       "prompt": "prompts/champagne-elegance-window-16x9.txt",
       "manifest": "manifests/champagne-elegance-window-16x9.json",
-      "bytes": 4762785,
-      "orientation": "landscape",
-      "name": "香槟雅奢 · 人物小窗"
+      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/champagne-elegance-window-16x9-resources.zip"
     },
     {
-      "slug": "concrete-annotation-window-9x16",
-      "file": "concrete-annotation-window-9x16-resources.zip",
-      "sha256": "0e7fef39916a29dd8256ddd14f55d6e16a893e8202ad6386df3d83ab8fa64304",
+      "id": "concrete-annotation-window-9x16",
+      "name": "水泥批注 · 人物小窗",
+      "orientation": "portrait",
       "prompt": "prompts/concrete-annotation-window-9x16.txt",
       "manifest": "manifests/concrete-annotation-window-9x16.json",
-      "bytes": 4097760,
-      "orientation": "portrait",
-      "name": "水泥批注 · 人物小窗"
+      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/concrete-annotation-window-9x16-resources.zip"
     },
     {
-      "slug": "cream-green-window-9x16",
-      "file": "cream-green-window-9x16-resources.zip",
-      "sha256": "290cb5ad5914cb2a2a02d035f9927e0470ce03c1a4b8f0cdf8bf55ecc78359ce",
+      "id": "cream-green-window-9x16",
+      "name": "奶油绿意 · 人物小窗",
+      "orientation": "portrait",
       "prompt": "prompts/cream-green-window-9x16.txt",
       "manifest": "manifests/cream-green-window-9x16.json",
-      "bytes": 4687326,
-      "orientation": "portrait",
-      "name": "奶油绿意 · 人物小窗"
+      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/cream-green-window-9x16-resources.zip"
     },
     {
-      "slug": "concrete-annotation-voice-9x16",
-      "file": "concrete-annotation-voice-9x16-resources.zip",
-      "sha256": "f100bec74f0bc6a1b776ece78b6bb59128057cb70e5629c5e96210d1c980304d",
+      "id": "concrete-annotation-voice-9x16",
+      "name": "水泥批注 · 纯配音",
+      "orientation": "portrait",
       "prompt": "prompts/concrete-annotation-voice-9x16.txt",
       "manifest": "manifests/concrete-annotation-voice-9x16.json",
-      "bytes": 2922904,
-      "orientation": "portrait",
-      "name": "水泥批注 · 纯配音"
+      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/concrete-annotation-voice-9x16-resources.zip"
     },
     {
-      "slug": "champagne-elegance-voice-9x16",
-      "file": "champagne-elegance-voice-9x16-resources.zip",
-      "sha256": "3f4520916295c8f0198c0e6ec52d1f723b515dc30ba0adc8efd72892ff8d5759",
+      "id": "champagne-elegance-voice-9x16",
+      "name": "香槟雅奢 · 纯配音",
+      "orientation": "portrait",
       "prompt": "prompts/champagne-elegance-voice-9x16.txt",
       "manifest": "manifests/champagne-elegance-voice-9x16.json",
-      "bytes": 2765533,
-      "orientation": "portrait",
-      "name": "香槟雅奢 · 纯配音"
+      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/champagne-elegance-voice-9x16-resources.zip"
     },
     {
-      "slug": "bento-pro-voice-9x16",
-      "file": "bento-pro-voice-9x16-resources.zip",
-      "sha256": "974da7e9b4acb65bb1e5dea47f2b44c2938a49a3f9f5035460510e2c1f02d10a",
+      "id": "bento-pro-voice-9x16",
+      "name": "极简 Bento · 纯配音",
+      "orientation": "portrait",
       "prompt": "prompts/bento-pro-voice-9x16.txt",
       "manifest": "manifests/bento-pro-voice-9x16.json",
-      "bytes": 3049894,
-      "orientation": "portrait",
-      "name": "极简 Bento · 纯配音"
+      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/bento-pro-voice-9x16-resources.zip"
     },
     {
-      "slug": "bento-pro-window-16x9",
-      "file": "bento-pro-window-16x9-resources.zip",
-      "sha256": "92c59693e48cbe12d4cd23ba9a57da81de1839707900757ad33194e36dc01b81",
+      "id": "bento-pro-window-16x9",
+      "name": "极简 Bento · 人物小窗",
+      "orientation": "landscape",
       "prompt": "prompts/bento-pro-window-16x9.txt",
       "manifest": "manifests/bento-pro-window-16x9.json",
-      "bytes": 4664857,
-      "orientation": "landscape",
-      "name": "极简 Bento · 人物小窗"
+      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/bento-pro-window-16x9-resources.zip"
     },
     {
-      "slug": "cyber-matrix-voice-9x16",
-      "file": "cyber-matrix-voice-9x16-resources.zip",
-      "sha256": "2bbed05ec1fe53db3bd27147016084025f57e3e974f653a3a3a77f4fc1d016e9",
+      "id": "cyber-matrix-voice-9x16",
+      "name": "赛博矩阵 · 纯配音",
+      "orientation": "portrait",
       "prompt": "prompts/cyber-matrix-voice-9x16.txt",
       "manifest": "manifests/cyber-matrix-voice-9x16.json",
-      "bytes": 3201864,
-      "orientation": "portrait",
-      "name": "赛博矩阵 · 纯配音"
+      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/cyber-matrix-voice-9x16-resources.zip"
     },
     {
-      "slug": "japanese-ma-voice-9x16",
-      "file": "japanese-ma-voice-9x16-resources.zip",
-      "sha256": "14a7804d6a8f532902c71399baec05e369840b0c02ad44fa07be134492012ed9",
+      "id": "japanese-ma-voice-9x16",
+      "name": "日式留白 · 纯配音",
+      "orientation": "portrait",
       "prompt": "prompts/japanese-ma-voice-9x16.txt",
       "manifest": "manifests/japanese-ma-voice-9x16.json",
-      "bytes": 3055139,
-      "orientation": "portrait",
-      "name": "日式留白 · 纯配音"
+      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/japanese-ma-voice-9x16-resources.zip"
     },
     {
-      "slug": "japanese-ma-window-9x16",
-      "file": "japanese-ma-window-9x16-resources.zip",
-      "sha256": "bbb963a65cd00ced348aea079079d5f0e56e782f477728fd2f911727f7b92244",
+      "id": "japanese-ma-window-9x16",
+      "name": "日式留白 · 人物小窗",
+      "orientation": "portrait",
       "prompt": "prompts/japanese-ma-window-9x16.txt",
       "manifest": "manifests/japanese-ma-window-9x16.json",
-      "bytes": 4439028,
-      "orientation": "portrait",
-      "name": "日式留白 · 人物小窗"
+      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/japanese-ma-window-9x16-resources.zip"
     },
     {
-      "slug": "kraft-dossier-window-9x16",
-      "file": "kraft-dossier-window-9x16-resources.zip",
-      "sha256": "7d46b369d49e185f5a468452f25b769c743ea207e48a915566bc96aa13de744f",
+      "id": "kraft-dossier-window-9x16",
+      "name": "牛皮卷宗 · 人物小窗",
+      "orientation": "portrait",
       "prompt": "prompts/kraft-dossier-window-9x16.txt",
       "manifest": "manifests/kraft-dossier-window-9x16.json",
-      "bytes": 4847082,
-      "orientation": "portrait",
-      "name": "牛皮卷宗 · 人物小窗"
+      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/kraft-dossier-window-9x16-resources.zip"
     },
     {
-      "slug": "kraft-dossier-window-16x9",
-      "file": "kraft-dossier-window-16x9-resources.zip",
-      "sha256": "2d82bb87d9329359618136852a676c4c8688f5a409eda3710b81ae5acc05f9a6",
+      "id": "kraft-dossier-window-16x9",
+      "name": "牛皮卷宗 · 人物小窗",
+      "orientation": "landscape",
       "prompt": "prompts/kraft-dossier-window-16x9.txt",
       "manifest": "manifests/kraft-dossier-window-16x9.json",
-      "bytes": 5124334,
-      "orientation": "landscape",
-      "name": "牛皮卷宗 · 人物小窗"
+      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/kraft-dossier-window-16x9-resources.zip"
     },
     {
-      "slug": "lab-inspect-voice-9x16",
-      "file": "lab-inspect-voice-9x16-resources.zip",
-      "sha256": "b6ef29b2e3c2fa5c05c009ccc5355cb9ffb3eb7efaee266d6344d69167d75263",
+      "id": "lab-inspect-voice-9x16",
+      "name": "质检实验室 · 纯配音",
+      "orientation": "portrait",
       "prompt": "prompts/lab-inspect-voice-9x16.txt",
       "manifest": "manifests/lab-inspect-voice-9x16.json",
-      "bytes": 2721983,
-      "orientation": "portrait",
-      "name": "质检实验室 · 纯配音"
+      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/lab-inspect-voice-9x16-resources.zip"
     },
     {
-      "slug": "lab-inspect-window-9x16",
-      "file": "lab-inspect-window-9x16-resources.zip",
-      "sha256": "89f518e78688a55ffc6a206e7a9adf10d278b11f935f9feb2ec7ff49a5731d40",
+      "id": "lab-inspect-window-9x16",
+      "name": "质检实验室 · 人物小窗",
+      "orientation": "portrait",
       "prompt": "prompts/lab-inspect-window-9x16.txt",
       "manifest": "manifests/lab-inspect-window-9x16.json",
-      "bytes": 3837928,
-      "orientation": "portrait",
-      "name": "质检实验室 · 人物小窗"
+      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/lab-inspect-window-9x16-resources.zip"
     },
     {
-      "slug": "neo-brutal-alert-window-9x16",
-      "file": "neo-brutal-alert-window-9x16-resources.zip",
-      "sha256": "344c4c9fd4f947b2a8bba46ee730cdbe983ff3f6793692516ec49171ace16e8d",
+      "id": "neo-brutal-alert-window-9x16",
+      "name": "新粗野警戒 · 人物小窗",
+      "orientation": "portrait",
       "prompt": "prompts/neo-brutal-alert-window-9x16.txt",
       "manifest": "manifests/neo-brutal-alert-window-9x16.json",
-      "bytes": 4207907,
-      "orientation": "portrait",
-      "name": "新粗野警戒 · 人物小窗"
+      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/neo-brutal-alert-window-9x16-resources.zip"
     },
     {
-      "slug": "lab-inspect-window-16x9",
-      "file": "lab-inspect-window-16x9-resources.zip",
-      "sha256": "2e4955c420c8489e6ef4e5e6db5c5ff38590339e32c5d7bf5d5bdc9fde7cf5cc",
+      "id": "lab-inspect-window-16x9",
+      "name": "质检实验室 · 人物小窗",
+      "orientation": "landscape",
       "prompt": "prompts/lab-inspect-window-16x9.txt",
       "manifest": "manifests/lab-inspect-window-16x9.json",
-      "bytes": 4000356,
-      "orientation": "landscape",
-      "name": "质检实验室 · 人物小窗"
+      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/lab-inspect-window-16x9-resources.zip"
     },
     {
-      "slug": "neo-brutal-alert-voice-9x16",
-      "file": "neo-brutal-alert-voice-9x16-resources.zip",
-      "sha256": "8852e15a988ec92da2bceab92c9d6e84b536b7d7a24f501f002be926c3bb2dd6",
+      "id": "neo-brutal-alert-voice-9x16",
+      "name": "新粗野警戒 · 纯配音",
+      "orientation": "portrait",
       "prompt": "prompts/neo-brutal-alert-voice-9x16.txt",
       "manifest": "manifests/neo-brutal-alert-voice-9x16.json",
-      "bytes": 2905127,
-      "orientation": "portrait",
-      "name": "新粗野警戒 · 纯配音"
+      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/neo-brutal-alert-voice-9x16-resources.zip"
     },
     {
-      "slug": "risograph-zine-voice-9x16",
-      "file": "risograph-zine-voice-9x16-resources.zip",
-      "sha256": "de53de7c6e2a29c35bed343dbb752893eead7508e891727808dc85329d58d296",
+      "id": "risograph-zine-voice-9x16",
+      "name": "复古孔版 · 纯配音",
+      "orientation": "portrait",
       "prompt": "prompts/risograph-zine-voice-9x16.txt",
       "manifest": "manifests/risograph-zine-voice-9x16.json",
-      "bytes": 3070883,
-      "orientation": "portrait",
-      "name": "复古孔版 · 纯配音"
+      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/risograph-zine-voice-9x16-resources.zip"
     },
     {
-      "slug": "swiss-editorial-window-16x9",
-      "file": "swiss-editorial-window-16x9-resources.zip",
-      "sha256": "ee24fc51c64b3fa5ca06ea7aab73d1c4c7134b1aab12944c464de85181899801",
+      "id": "swiss-editorial-window-16x9",
+      "name": "瑞士编辑 · 人物小窗",
+      "orientation": "landscape",
       "prompt": "prompts/swiss-editorial-window-16x9.txt",
       "manifest": "manifests/swiss-editorial-window-16x9.json",
-      "bytes": 4988376,
-      "orientation": "landscape",
-      "name": "瑞士编辑 · 人物小窗"
+      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/swiss-editorial-window-16x9-resources.zip"
     },
     {
-      "slug": "risograph-zine-window-9x16",
-      "file": "risograph-zine-window-9x16-resources.zip",
-      "sha256": "77546376936111782fae50e478ded6e2663351a339359c277fca58450e286991",
+      "id": "risograph-zine-window-9x16",
+      "name": "复古孔版 · 人物小窗",
+      "orientation": "portrait",
       "prompt": "prompts/risograph-zine-window-9x16.txt",
       "manifest": "manifests/risograph-zine-window-9x16.json",
-      "bytes": 4695338,
-      "orientation": "portrait",
-      "name": "复古孔版 · 人物小窗"
+      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/risograph-zine-window-9x16-resources.zip"
     },
     {
-      "slug": "swiss-editorial-voice-9x16",
-      "file": "swiss-editorial-voice-9x16-resources.zip",
-      "sha256": "7b424bc6a87240dc246472f26c1f28e65736842d4971d92807160576f672483a",
+      "id": "swiss-editorial-voice-9x16",
+      "name": "瑞士编辑 · 纯配音",
+      "orientation": "portrait",
       "prompt": "prompts/swiss-editorial-voice-9x16.txt",
       "manifest": "manifests/swiss-editorial-voice-9x16.json",
-      "bytes": 3121390,
-      "orientation": "portrait",
-      "name": "瑞士编辑 · 纯配音"
+      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/swiss-editorial-voice-9x16-resources.zip"
     },
     {
-      "slug": "tech-blueprint-voice-9x16",
-      "file": "tech-blueprint-voice-9x16-resources.zip",
-      "sha256": "29ba756934fd2f29d4f69a5c92933b81958b48f5536fdf30064429d03636f077",
+      "id": "tech-blueprint-voice-9x16",
+      "name": "技术蓝图 · 纯配音",
+      "orientation": "portrait",
       "prompt": "prompts/tech-blueprint-voice-9x16.txt",
       "manifest": "manifests/tech-blueprint-voice-9x16.json",
-      "bytes": 3050234,
-      "orientation": "portrait",
-      "name": "技术蓝图 · 纯配音"
+      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/tech-blueprint-voice-9x16-resources.zip"
     },
     {
-      "slug": "xuan-paper-finance-window-9x16",
-      "file": "xuan-paper-finance-window-9x16-resources.zip",
-      "sha256": "723260e7a954f02f8eb351c1d54c7e1b38fe98e4429d60c8f2e093dfb1f4f539",
+      "id": "xuan-paper-finance-window-9x16",
+      "name": "宣纸剪报 · 人物小窗",
+      "orientation": "portrait",
       "prompt": "prompts/xuan-paper-finance-window-9x16.txt",
       "manifest": "manifests/xuan-paper-finance-window-9x16.json",
-      "bytes": 4966818,
-      "orientation": "portrait",
-      "name": "宣纸剪报 · 人物小窗"
+      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/xuan-paper-finance-window-9x16-resources.zip"
     },
     {
-      "slug": "xuan-paper-finance-voice-9x16",
-      "file": "xuan-paper-finance-voice-9x16-resources.zip",
-      "sha256": "2b4887b8cde4db05f7402fec5df3de2cd5da5a98a0115f8c99f7361819bf3654",
+      "id": "xuan-paper-finance-voice-9x16",
+      "name": "宣纸剪报 · 纯配音",
+      "orientation": "portrait",
       "prompt": "prompts/xuan-paper-finance-voice-9x16.txt",
       "manifest": "manifests/xuan-paper-finance-voice-9x16.json",
-      "bytes": 3304892,
-      "orientation": "portrait",
-      "name": "宣纸剪报 · 纯配音"
+      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/xuan-paper-finance-voice-9x16-resources.zip"
     },
     {
-      "slug": "japanese-ma-window-16x9",
-      "file": "japanese-ma-window-16x9-resources.zip",
-      "sha256": "2b67c0ff4526d08524d7cad95a4996827a9a27b476a37518e26f3d90701ad3e4",
+      "id": "japanese-ma-window-16x9",
+      "name": "日式留白 · 人物小窗",
+      "orientation": "landscape",
       "prompt": "prompts/japanese-ma-window-16x9.txt",
       "manifest": "manifests/japanese-ma-window-16x9.json",
-      "bytes": 4739630,
-      "orientation": "landscape",
-      "name": "日式留白 · 人物小窗"
+      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/japanese-ma-window-16x9-resources.zip"
     },
     {
-      "slug": "kraft-dossier-voice-9x16",
-      "file": "kraft-dossier-voice-9x16-resources.zip",
-      "sha256": "ef7baa391eb089839398ad94763f7f5bf2fe3d5b92f8b8d40ed4464c1dadbd9a",
+      "id": "kraft-dossier-voice-9x16",
+      "name": "牛皮卷宗 · 纯配音",
+      "orientation": "portrait",
       "prompt": "prompts/kraft-dossier-voice-9x16.txt",
       "manifest": "manifests/kraft-dossier-voice-9x16.json",
-      "bytes": 3352286,
-      "orientation": "portrait",
-      "name": "牛皮卷宗 · 纯配音"
+      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/kraft-dossier-voice-9x16-resources.zip"
     },
     {
-      "slug": "bento-pro-window-9x16",
-      "file": "bento-pro-window-9x16-resources.zip",
-      "sha256": "ef8a418ac91a3020bdd64dd1a0bcd81603a0b2b2f2d1f756f5c85513789a1299",
+      "id": "bento-pro-window-9x16",
+      "name": "极简 Bento · 人物小窗",
+      "orientation": "portrait",
       "prompt": "prompts/bento-pro-window-9x16.txt",
       "manifest": "manifests/bento-pro-window-9x16.json",
-      "bytes": 4393852,
-      "orientation": "portrait",
-      "name": "极简 Bento · 人物小窗"
+      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/bento-pro-window-9x16-resources.zip"
     },
     {
-      "slug": "blueprint-dark-window-9x16",
-      "file": "blueprint-dark-window-9x16-resources.zip",
-      "sha256": "c780ef372debec86b165d6d33adfb4e88e77bc04e1d00634558f41bb474a3763",
+      "id": "blueprint-dark-window-9x16",
+      "name": "深色蓝图 · 人物小窗",
+      "orientation": "portrait",
       "prompt": "prompts/blueprint-dark-window-9x16.txt",
       "manifest": "manifests/blueprint-dark-window-9x16.json",
-      "bytes": 6111497,
-      "orientation": "portrait",
-      "name": "深色蓝图 · 人物小窗"
+      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/blueprint-dark-window-9x16-resources.zip"
     },
     {
-      "slug": "blueprint-dark-voice-16x9",
-      "file": "blueprint-dark-voice-16x9-resources.zip",
-      "sha256": "701883209155f58f9c5c0aa9277e80799006b99739737fc8fb7ac74c9aed329f",
+      "id": "blueprint-dark-voice-16x9",
+      "name": "深色蓝图 · 纯配音",
+      "orientation": "landscape",
       "prompt": "prompts/blueprint-dark-voice-16x9.txt",
       "manifest": "manifests/blueprint-dark-voice-16x9.json",
-      "bytes": 2624844,
-      "orientation": "landscape",
-      "name": "深色蓝图 · 纯配音"
+      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/blueprint-dark-voice-16x9-resources.zip"
     },
     {
-      "slug": "blueprint-dark-voice-9x16",
-      "file": "blueprint-dark-voice-9x16-resources.zip",
-      "sha256": "2eb993c2edfd1765f141d6e95463db731eca621c9b9d7857e1f6628a1123b305",
+      "id": "blueprint-dark-voice-9x16",
+      "name": "深色蓝图 · 纯配音",
+      "orientation": "portrait",
       "prompt": "prompts/blueprint-dark-voice-9x16.txt",
       "manifest": "manifests/blueprint-dark-voice-9x16.json",
-      "bytes": 2847862,
-      "orientation": "portrait",
-      "name": "深色蓝图 · 纯配音"
+      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/blueprint-dark-voice-9x16-resources.zip"
     },
     {
-      "slug": "whiteboard-warm-voice-9x16",
-      "file": "whiteboard-warm-voice-9x16-resources.zip",
-      "sha256": "0585522719ab7ba582f27960f714383e6aae35c256763841dc180c08f1bb0ee4",
+      "id": "whiteboard-warm-voice-9x16",
+      "name": "暖白板 · 纯配音",
+      "orientation": "portrait",
       "prompt": "prompts/whiteboard-warm-voice-9x16.txt",
       "manifest": "manifests/whiteboard-warm-voice-9x16.json",
-      "bytes": 2658217,
-      "orientation": "portrait",
-      "name": "暖白板 · 纯配音"
+      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/whiteboard-warm-voice-9x16-resources.zip"
     },
     {
-      "slug": "whiteboard-warm-window-16x9",
-      "file": "whiteboard-warm-window-16x9-resources.zip",
-      "sha256": "eee3be88fe7c8d34716602454f14c46d383c53a26203e0bd375cd7fecad81b50",
+      "id": "whiteboard-warm-window-16x9",
+      "name": "暖白板 · 人物小窗",
+      "orientation": "landscape",
       "prompt": "prompts/whiteboard-warm-window-16x9.txt",
       "manifest": "manifests/whiteboard-warm-window-16x9.json",
-      "bytes": 5849714,
-      "orientation": "landscape",
-      "name": "暖白板 · 人物小窗"
+      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/whiteboard-warm-window-16x9-resources.zip"
     },
     {
-      "slug": "tech-purple-window-16x9",
-      "file": "tech-purple-window-16x9-resources.zip",
-      "sha256": "712f54468c46929b4e1d8b595cb817c9e7397f73ec18e516d07dd97c44525819",
+      "id": "tech-purple-window-16x9",
+      "name": "暗紫科技 · 人物小窗",
+      "orientation": "landscape",
       "prompt": "prompts/tech-purple-window-16x9.txt",
       "manifest": "manifests/tech-purple-window-16x9.json",
-      "bytes": 3418110,
-      "orientation": "landscape",
-      "name": "暗紫科技 · 人物小窗"
+      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/tech-purple-window-16x9-resources.zip"
     },
     {
-      "slug": "tech-purple-voice-16x9",
-      "file": "tech-purple-voice-16x9-resources.zip",
-      "sha256": "43b12510aecc9c67ec0dd50473133757b7baf7b6dd32ccb23b948e271de02b3e",
+      "id": "tech-purple-voice-16x9",
+      "name": "暗紫科技 · 纯配音",
+      "orientation": "landscape",
       "prompt": "prompts/tech-purple-voice-16x9.txt",
       "manifest": "manifests/tech-purple-voice-16x9.json",
-      "bytes": 1819257,
-      "orientation": "landscape",
-      "name": "暗紫科技 · 纯配音"
+      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/tech-purple-voice-16x9-resources.zip"
     },
     {
-      "slug": "tech-purple-voice-9x16",
-      "file": "tech-purple-voice-9x16-resources.zip",
-      "sha256": "6154ce1114b71c03bc5426f12c00d514727499888ab84ac07b9636ca54fea97a",
+      "id": "tech-purple-voice-9x16",
+      "name": "暗紫科技 · 纯配音",
+      "orientation": "portrait",
       "prompt": "prompts/tech-purple-voice-9x16.txt",
       "manifest": "manifests/tech-purple-voice-9x16.json",
-      "bytes": 2303045,
-      "orientation": "portrait",
-      "name": "暗紫科技 · 纯配音"
+      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/tech-purple-voice-9x16-resources.zip"
     },
     {
-      "slug": "tech-purple-presenter-9x16",
-      "file": "tech-purple-presenter-9x16-resources.zip",
-      "sha256": "a6bb09f8e1e220a50e59f0589b42936e848e84a0d65de1f2ca5cd444393443e1",
+      "id": "tech-purple-presenter-9x16",
+      "name": "暗紫科技 · 人物主导",
+      "orientation": "portrait",
       "prompt": "prompts/tech-purple-presenter-9x16.txt",
       "manifest": "manifests/tech-purple-presenter-9x16.json",
-      "bytes": 4383419,
-      "orientation": "portrait",
-      "name": "暗紫科技 · 人物主导"
+      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/tech-purple-presenter-9x16-resources.zip"
     },
     {
-      "slug": "pop-fun-voice-16x9",
-      "file": "pop-fun-voice-16x9-resources.zip",
-      "sha256": "cee2313f4fbd5a5e4155f00a8c837aedc82d0e89caf5ae296fa7e4174b56b7db",
+      "id": "pop-fun-voice-16x9",
+      "name": "活力娱乐 · 纯配音",
+      "orientation": "landscape",
       "prompt": "prompts/pop-fun-voice-16x9.txt",
       "manifest": "manifests/pop-fun-voice-16x9.json",
-      "bytes": 1795458,
-      "orientation": "landscape",
-      "name": "活力娱乐 · 纯配音"
+      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/pop-fun-voice-16x9-resources.zip"
     },
     {
-      "slug": "pop-fun-voice-9x16",
-      "file": "pop-fun-voice-9x16-resources.zip",
-      "sha256": "2489e2e5e018db9418c00d2449df7b6de0cfbef2a9013d03f8be68e73ac438c8",
+      "id": "pop-fun-voice-9x16",
+      "name": "活力娱乐 · 纯配音",
+      "orientation": "portrait",
       "prompt": "prompts/pop-fun-voice-9x16.txt",
       "manifest": "manifests/pop-fun-voice-9x16.json",
-      "bytes": 1781430,
-      "orientation": "portrait",
-      "name": "活力娱乐 · 纯配音"
+      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/pop-fun-voice-9x16-resources.zip"
     },
     {
-      "slug": "navy-pink-window-16x9",
-      "file": "navy-pink-window-16x9-resources.zip",
-      "sha256": "8624e1cc392f21d34c4b34c9fe380748d0529a16a4668173153dbbcecbc035c8",
+      "id": "navy-pink-window-16x9",
+      "name": "藏青亮粉 · 人物小窗",
+      "orientation": "landscape",
       "prompt": "prompts/navy-pink-window-16x9.txt",
       "manifest": "manifests/navy-pink-window-16x9.json",
-      "bytes": 5655968,
-      "orientation": "landscape",
-      "name": "藏青亮粉 · 人物小窗"
+      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/navy-pink-window-16x9-resources.zip"
     },
     {
-      "slug": "navy-pink-window-9x16",
-      "file": "navy-pink-window-9x16-resources.zip",
-      "sha256": "8fa2282cc5a8ed6a6bda9b6fe01b6ab73ea671354487fd430444ee5e67bd0ac0",
+      "id": "navy-pink-window-9x16",
+      "name": "藏青亮粉 · 人物小窗",
+      "orientation": "portrait",
       "prompt": "prompts/navy-pink-window-9x16.txt",
       "manifest": "manifests/navy-pink-window-9x16.json",
-      "bytes": 3829272,
-      "orientation": "portrait",
-      "name": "藏青亮粉 · 人物小窗"
+      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/navy-pink-window-9x16-resources.zip"
     },
     {
-      "slug": "navy-pink-voice-16x9",
-      "file": "navy-pink-voice-16x9-resources.zip",
-      "sha256": "025831ea2b68f3b56a7c08cdec22a85841ab38b2850346aea7b21802ee431d13",
+      "id": "navy-pink-voice-16x9",
+      "name": "藏青亮粉 · 纯配音",
+      "orientation": "landscape",
       "prompt": "prompts/navy-pink-voice-16x9.txt",
       "manifest": "manifests/navy-pink-voice-16x9.json",
-      "bytes": 2132318,
-      "orientation": "landscape",
-      "name": "藏青亮粉 · 纯配音"
+      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/navy-pink-voice-16x9-resources.zip"
     },
     {
-      "slug": "navy-pink-voice-9x16",
-      "file": "navy-pink-voice-9x16-resources.zip",
-      "sha256": "6dae2130e79bb7bc7691b66e7a6cbc11ce4e8858c47d7ddeaec58bbc8009bda5",
+      "id": "navy-pink-voice-9x16",
+      "name": "藏青亮粉 · 纯配音",
+      "orientation": "portrait",
       "prompt": "prompts/navy-pink-voice-9x16.txt",
       "manifest": "manifests/navy-pink-voice-9x16.json",
-      "bytes": 1867211,
-      "orientation": "portrait",
-      "name": "藏青亮粉 · 纯配音"
+      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/navy-pink-voice-9x16-resources.zip"
     },
     {
-      "slug": "motion-whiteboard-window-16x9",
-      "file": "motion-whiteboard-window-16x9-resources.zip",
-      "sha256": "98147f2cae3862631991275489aeda4aa4c511b340aaec269e604df6048171b4",
+      "id": "motion-whiteboard-window-16x9",
+      "name": "极客白板流 · 人物小窗",
+      "orientation": "landscape",
       "prompt": "prompts/motion-whiteboard-window-16x9.txt",
       "manifest": "manifests/motion-whiteboard-window-16x9.json",
-      "bytes": 4484824,
-      "orientation": "landscape",
-      "name": "极客白板流 · 人物小窗"
+      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/motion-whiteboard-window-16x9-resources.zip"
     },
     {
-      "slug": "motion-whiteboard-window-9x16",
-      "file": "motion-whiteboard-window-9x16-resources.zip",
-      "sha256": "092a4afb2657e1f3ea2216282b9cac7f90509653dbdd471faf2864713f1683e6",
+      "id": "motion-whiteboard-window-9x16",
+      "name": "极客白板流 · 人物小窗",
+      "orientation": "portrait",
       "prompt": "prompts/motion-whiteboard-window-9x16.txt",
       "manifest": "manifests/motion-whiteboard-window-9x16.json",
-      "bytes": 4300457,
-      "orientation": "portrait",
-      "name": "极客白板流 · 人物小窗"
+      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/motion-whiteboard-window-9x16-resources.zip"
     },
     {
-      "slug": "lilac-neon-window-16x9",
-      "file": "lilac-neon-window-16x9-resources.zip",
-      "sha256": "b7c2ac077585ee1e408e244cd5be6b0db676eddf9fb857c8c20c7caf34b2b3a1",
+      "id": "lilac-neon-window-16x9",
+      "name": "淡紫荧光 · 人物小窗",
+      "orientation": "landscape",
       "prompt": "prompts/lilac-neon-window-16x9.txt",
       "manifest": "manifests/lilac-neon-window-16x9.json",
-      "bytes": 3385983,
-      "orientation": "landscape",
-      "name": "淡紫荧光 · 人物小窗"
+      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/lilac-neon-window-16x9-resources.zip"
     },
     {
-      "slug": "lilac-neon-voice-16x9",
-      "file": "lilac-neon-voice-16x9-resources.zip",
-      "sha256": "bb381e8713ef70186f6ea801713bb02562792bd936143877b7f8484d19ffe907",
+      "id": "lilac-neon-voice-16x9",
+      "name": "淡紫荧光 · 纯配音",
+      "orientation": "landscape",
       "prompt": "prompts/lilac-neon-voice-16x9.txt",
       "manifest": "manifests/lilac-neon-voice-16x9.json",
-      "bytes": 1774865,
-      "orientation": "landscape",
-      "name": "淡紫荧光 · 纯配音"
+      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/lilac-neon-voice-16x9-resources.zip"
     },
     {
-      "slug": "lilac-neon-voice-9x16",
-      "file": "lilac-neon-voice-9x16-resources.zip",
-      "sha256": "a1c9744ddd64fa88ad1410eb1985c08fee10dce381edb39aac835f7d8066f834",
+      "id": "lilac-neon-voice-9x16",
+      "name": "淡紫荧光 · 纯配音",
+      "orientation": "portrait",
       "prompt": "prompts/lilac-neon-voice-9x16.txt",
       "manifest": "manifests/lilac-neon-voice-9x16.json",
-      "bytes": 2310123,
-      "orientation": "portrait",
-      "name": "淡紫荧光 · 纯配音"
+      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/lilac-neon-voice-9x16-resources.zip"
     },
     {
-      "slug": "lilac-neon-presenter-9x16",
-      "file": "lilac-neon-presenter-9x16-resources.zip",
-      "sha256": "d5a569536bb93d05cb1332594995a192290ef3cea4967bc1121e71d0f614492c",
+      "id": "lilac-neon-presenter-9x16",
+      "name": "淡紫荧光 · 人物主导",
+      "orientation": "portrait",
       "prompt": "prompts/lilac-neon-presenter-9x16.txt",
       "manifest": "manifests/lilac-neon-presenter-9x16.json",
-      "bytes": 4400981,
-      "orientation": "portrait",
-      "name": "淡紫荧光 · 人物主导"
+      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/lilac-neon-presenter-9x16-resources.zip"
     },
     {
-      "slug": "illust-fun-voice-16x9",
-      "file": "illust-fun-voice-16x9-resources.zip",
-      "sha256": "80fd658c773b19fd5eda69f5983fcb7d34242b352d75b4bcc74887e42db135bd",
+      "id": "illust-fun-voice-16x9",
+      "name": "晴空插画 · 纯配音",
+      "orientation": "landscape",
       "prompt": "prompts/illust-fun-voice-16x9.txt",
       "manifest": "manifests/illust-fun-voice-16x9.json",
-      "bytes": 1802467,
-      "orientation": "landscape",
-      "name": "晴空插画 · 纯配音"
+      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/illust-fun-voice-16x9-resources.zip"
     },
     {
-      "slug": "illust-fun-voice-9x16",
-      "file": "illust-fun-voice-9x16-resources.zip",
-      "sha256": "503e74303ddb70f2c537c1cfae6e5a49789a2c6ad8aa73f5191e56a0bcac0dd7",
+      "id": "illust-fun-voice-9x16",
+      "name": "晴空插画 · 纯配音",
+      "orientation": "portrait",
       "prompt": "prompts/illust-fun-voice-9x16.txt",
       "manifest": "manifests/illust-fun-voice-9x16.json",
-      "bytes": 1788236,
-      "orientation": "portrait",
-      "name": "晴空插画 · 纯配音"
+      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/illust-fun-voice-9x16-resources.zip"
     },
     {
-      "slug": "illust-fun-presenter-9x16",
-      "file": "illust-fun-presenter-9x16-resources.zip",
-      "sha256": "5a13722dfafe78d213ac44aee2dd5c86f3abd264456cf99a92cf15887026c8ec",
+      "id": "illust-fun-presenter-9x16",
+      "name": "晴空插画 · 人物主导",
+      "orientation": "portrait",
       "prompt": "prompts/illust-fun-presenter-9x16.txt",
       "manifest": "manifests/illust-fun-presenter-9x16.json",
-      "bytes": 5716314,
-      "orientation": "portrait",
-      "name": "晴空插画 · 人物主导"
+      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/illust-fun-presenter-9x16-resources.zip"
     },
     {
-      "slug": "forest-green-window-16x9",
-      "file": "forest-green-window-16x9-resources.zip",
-      "sha256": "add249b93be0c004c35c799c8466b94298e136f91099c33e594c296cdb70427d",
+      "id": "forest-green-window-16x9",
+      "name": "森系绿白 · 人物小窗",
+      "orientation": "landscape",
       "prompt": "prompts/forest-green-window-16x9.txt",
       "manifest": "manifests/forest-green-window-16x9.json",
-      "bytes": 3327749,
-      "orientation": "landscape",
-      "name": "森系绿白 · 人物小窗"
+      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/forest-green-window-16x9-resources.zip"
     },
     {
-      "slug": "forest-green-window-9x16",
-      "file": "forest-green-window-9x16-resources.zip",
-      "sha256": "e51c6a86bdbe99230a87b4b4c679e14cf2f1075a86a573f4cac01b8cafb1afcb",
+      "id": "forest-green-window-9x16",
+      "name": "森系绿白 · 人物小窗",
+      "orientation": "portrait",
       "prompt": "prompts/forest-green-window-9x16.txt",
       "manifest": "manifests/forest-green-window-9x16.json",
-      "bytes": 3887310,
-      "orientation": "portrait",
-      "name": "森系绿白 · 人物小窗"
+      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/forest-green-window-9x16-resources.zip"
     },
     {
-      "slug": "forest-green-voice-16x9",
-      "file": "forest-green-voice-16x9-resources.zip",
-      "sha256": "dec08c0cfebc33d1004905424cf73d55c2cae30e356a27feb99c77d6936fc68f",
+      "id": "forest-green-voice-16x9",
+      "name": "森系绿白 · 纯配音",
+      "orientation": "landscape",
       "prompt": "prompts/forest-green-voice-16x9.txt",
       "manifest": "manifests/forest-green-voice-16x9.json",
-      "bytes": 2338011,
-      "orientation": "landscape",
-      "name": "森系绿白 · 纯配音"
+      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/forest-green-voice-16x9-resources.zip"
     },
     {
-      "slug": "forest-green-voice-9x16",
-      "file": "forest-green-voice-9x16-resources.zip",
-      "sha256": "f6c347ffb8c64a9dbb15ab61501ead77d734dc5f2b29eee6eb676df617449e53",
+      "id": "forest-green-voice-9x16",
+      "name": "森系绿白 · 纯配音",
+      "orientation": "portrait",
       "prompt": "prompts/forest-green-voice-9x16.txt",
       "manifest": "manifests/forest-green-voice-9x16.json",
-      "bytes": 2796439,
-      "orientation": "portrait",
-      "name": "森系绿白 · 纯配音"
+      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/forest-green-voice-9x16-resources.zip"
     },
     {
-      "slug": "forest-green-presenter-9x16",
-      "file": "forest-green-presenter-9x16-resources.zip",
-      "sha256": "80302d08b9c1dd64c6a55b8ab8844d6f89142bad6f8541814fd3e939a5683f73",
+      "id": "forest-green-presenter-9x16",
+      "name": "森系绿白 · 人物主导",
+      "orientation": "portrait",
       "prompt": "prompts/forest-green-presenter-9x16.txt",
       "manifest": "manifests/forest-green-presenter-9x16.json",
-      "bytes": 5136875,
-      "orientation": "portrait",
-      "name": "森系绿白 · 人物主导"
+      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/forest-green-presenter-9x16-resources.zip"
     },
     {
-      "slug": "cream-journal-window-16x9",
-      "file": "cream-journal-window-16x9-resources.zip",
-      "sha256": "0faa773dbc8ca00df00d5d1ab9d1087651d1f2ac4f45f48c550e2cb58fa54c05",
+      "id": "cream-journal-window-16x9",
+      "name": "奶油手账 · 人物小窗",
+      "orientation": "landscape",
       "prompt": "prompts/cream-journal-window-16x9.txt",
       "manifest": "manifests/cream-journal-window-16x9.json",
-      "bytes": 5363474,
-      "orientation": "landscape",
-      "name": "奶油手账 · 人物小窗"
+      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/cream-journal-window-16x9-resources.zip"
     },
     {
-      "slug": "cream-journal-window-9x16",
-      "file": "cream-journal-window-9x16-resources.zip",
-      "sha256": "398cb4136aacf46c6e918ea53879a3c86fa6b86de5eacb8b3258a179f0f3a2ec",
+      "id": "cream-journal-window-9x16",
+      "name": "奶油手账 · 人物小窗",
+      "orientation": "portrait",
       "prompt": "prompts/cream-journal-window-9x16.txt",
       "manifest": "manifests/cream-journal-window-9x16.json",
-      "bytes": 4424457,
-      "orientation": "portrait",
-      "name": "奶油手账 · 人物小窗"
+      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/cream-journal-window-9x16-resources.zip"
     },
     {
-      "slug": "cream-journal-voice-16x9",
-      "file": "cream-journal-voice-16x9-resources.zip",
-      "sha256": "f837da64e766de2837c728042ac8e44aac8614559d2df348925329215f11d368",
+      "id": "cream-journal-voice-16x9",
+      "name": "奶油手账 · 纯配音",
+      "orientation": "landscape",
       "prompt": "prompts/cream-journal-voice-16x9.txt",
       "manifest": "manifests/cream-journal-voice-16x9.json",
-      "bytes": 3755440,
-      "orientation": "landscape",
-      "name": "奶油手账 · 纯配音"
+      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/cream-journal-voice-16x9-resources.zip"
     },
     {
-      "slug": "cream-journal-voice-9x16",
-      "file": "cream-journal-voice-9x16-resources.zip",
-      "sha256": "30bc484e6ff0a92f5873a70c1b993e2bacb0965c2e898711ddd03c69b77da0fa",
+      "id": "cream-journal-voice-9x16",
+      "name": "奶油手账 · 纯配音",
+      "orientation": "portrait",
       "prompt": "prompts/cream-journal-voice-9x16.txt",
       "manifest": "manifests/cream-journal-voice-9x16.json",
-      "bytes": 2791794,
-      "orientation": "portrait",
-      "name": "奶油手账 · 纯配音"
+      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/cream-journal-voice-9x16-resources.zip"
     },
     {
-      "slug": "cream-journal-presenter-9x16",
-      "file": "cream-journal-presenter-9x16-resources.zip",
-      "sha256": "d3644389c129580b6d663eb1dc26ad89d0c6de49d6060cd5be27e62f6c36ff29",
+      "id": "cream-journal-presenter-9x16",
+      "name": "奶油手账 · 人物主导",
+      "orientation": "portrait",
       "prompt": "prompts/cream-journal-presenter-9x16.txt",
       "manifest": "manifests/cream-journal-presenter-9x16.json",
-      "bytes": 4723540,
-      "orientation": "portrait",
-      "name": "奶油手账 · 人物主导"
+      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/cream-journal-presenter-9x16-resources.zip"
     },
     {
-      "slug": "charcoal-blue-window-16x9",
-      "file": "charcoal-blue-window-16x9-resources.zip",
-      "sha256": "299eb99dc2376ce514bfcd5a2d7bca3a4f0270e386ffe797fbc69962496da9b7",
+      "id": "charcoal-blue-window-16x9",
+      "name": "炭黑电光蓝 · 人物小窗",
+      "orientation": "landscape",
       "prompt": "prompts/charcoal-blue-window-16x9.txt",
       "manifest": "manifests/charcoal-blue-window-16x9.json",
-      "bytes": 5577564,
-      "orientation": "landscape",
-      "name": "炭黑电光蓝 · 人物小窗"
+      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/charcoal-blue-window-16x9-resources.zip"
     },
     {
-      "slug": "charcoal-blue-window-9x16",
-      "file": "charcoal-blue-window-9x16-resources.zip",
-      "sha256": "d709d2010ab97b2b2d6e3e730f48bbddd6fb94208d5e6313ba221e31ec349732",
+      "id": "charcoal-blue-window-9x16",
+      "name": "炭黑电光蓝 · 人物小窗",
+      "orientation": "portrait",
       "prompt": "prompts/charcoal-blue-window-9x16.txt",
       "manifest": "manifests/charcoal-blue-window-9x16.json",
-      "bytes": 4317917,
-      "orientation": "portrait",
-      "name": "炭黑电光蓝 · 人物小窗"
+      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/charcoal-blue-window-9x16-resources.zip"
     },
     {
-      "slug": "charcoal-blue-voice-16x9",
-      "file": "charcoal-blue-voice-16x9-resources.zip",
-      "sha256": "d1b296196545c5219b4e0aa2129656074dacd7ad0972a1fefc3f34f26be4c7ac",
+      "id": "charcoal-blue-voice-16x9",
+      "name": "炭黑电光蓝 · 纯配音",
+      "orientation": "landscape",
       "prompt": "prompts/charcoal-blue-voice-16x9.txt",
       "manifest": "manifests/charcoal-blue-voice-16x9.json",
-      "bytes": 2527587,
-      "orientation": "landscape",
-      "name": "炭黑电光蓝 · 纯配音"
+      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/charcoal-blue-voice-16x9-resources.zip"
     },
     {
-      "slug": "charcoal-blue-voice-9x16",
-      "file": "charcoal-blue-voice-9x16-resources.zip",
-      "sha256": "303eeb67338d2ea71c47bf6d51fbd0453f2e11e5d62c8acd90cc18f50a335151",
+      "id": "charcoal-blue-voice-9x16",
+      "name": "炭黑电光蓝 · 纯配音",
+      "orientation": "portrait",
       "prompt": "prompts/charcoal-blue-voice-9x16.txt",
       "manifest": "manifests/charcoal-blue-voice-9x16.json",
-      "bytes": 2313880,
-      "orientation": "portrait",
-      "name": "炭黑电光蓝 · 纯配音"
+      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/charcoal-blue-voice-9x16-resources.zip"
     },
     {
-      "slug": "charcoal-blue-presenter-9x16",
-      "file": "charcoal-blue-presenter-9x16-resources.zip",
-      "sha256": "1c7c56422a7eb83de5335fb0fc81abdbb7015516679b3635fe17f5cd522414f0",
+      "id": "charcoal-blue-presenter-9x16",
+      "name": "炭黑电光蓝 · 人物主导",
+      "orientation": "portrait",
       "prompt": "prompts/charcoal-blue-presenter-9x16.txt",
       "manifest": "manifests/charcoal-blue-presenter-9x16.json",
-      "bytes": 5154370,
-      "orientation": "portrait",
-      "name": "炭黑电光蓝 · 人物主导"
+      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/charcoal-blue-presenter-9x16-resources.zip"
     },
     {
-      "slug": "chalkboard-window-16x9",
-      "file": "chalkboard-window-16x9-resources.zip",
-      "sha256": "858d95501edb4d18b834a626feece1e86a539ee87c45d63925dee8f08aec0c71",
+      "id": "chalkboard-window-16x9",
+      "name": "黑板粉笔 · 人物小窗",
+      "orientation": "landscape",
       "prompt": "prompts/chalkboard-window-16x9.txt",
       "manifest": "manifests/chalkboard-window-16x9.json",
-      "bytes": 4378564,
-      "orientation": "landscape",
-      "name": "黑板粉笔 · 人物小窗"
+      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/chalkboard-window-16x9-resources.zip"
     },
     {
-      "slug": "chalkboard-window-9x16",
-      "file": "chalkboard-window-9x16-resources.zip",
-      "sha256": "4054e67e57eb5ccacf24b16b8b71e01102b7d7439da2b5d6ff451833bc30ca2c",
+      "id": "chalkboard-window-9x16",
+      "name": "黑板粉笔 · 人物小窗",
+      "orientation": "portrait",
       "prompt": "prompts/chalkboard-window-9x16.txt",
       "manifest": "manifests/chalkboard-window-9x16.json",
-      "bytes": 4418612,
-      "orientation": "portrait",
-      "name": "黑板粉笔 · 人物小窗"
+      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/chalkboard-window-9x16-resources.zip"
     },
     {
-      "slug": "chalkboard-voice-16x9",
-      "file": "chalkboard-voice-16x9-resources.zip",
-      "sha256": "2e26251f43144b6a1f276198ee3b548586405e8e5ad67c4f08353dd1af65a7a6",
+      "id": "chalkboard-voice-16x9",
+      "name": "黑板粉笔 · 纯配音",
+      "orientation": "landscape",
       "prompt": "prompts/chalkboard-voice-16x9.txt",
       "manifest": "manifests/chalkboard-voice-16x9.json",
-      "bytes": 2738726,
-      "orientation": "landscape",
-      "name": "黑板粉笔 · 纯配音"
+      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/chalkboard-voice-16x9-resources.zip"
     },
     {
-      "slug": "chalkboard-voice-9x16",
-      "file": "chalkboard-voice-9x16-resources.zip",
-      "sha256": "5d131ef80a5b70ac6c2fa8f5bde5fe2427cdda7aa3827a9f6b2182d59b498d06",
+      "id": "chalkboard-voice-9x16",
+      "name": "黑板粉笔 · 纯配音",
+      "orientation": "portrait",
       "prompt": "prompts/chalkboard-voice-9x16.txt",
       "manifest": "manifests/chalkboard-voice-9x16.json",
-      "bytes": 2837035,
-      "orientation": "portrait",
-      "name": "黑板粉笔 · 纯配音"
+      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/chalkboard-voice-9x16-resources.zip"
     },
     {
-      "slug": "chalkboard-presenter-9x16",
-      "file": "chalkboard-presenter-9x16-resources.zip",
-      "sha256": "a4d6d2824b57a1d96a46ac033ecfd27c670dc2352321ed33334c775eeafe733b",
+      "id": "chalkboard-presenter-9x16",
+      "name": "黑板粉笔 · 人物主导",
+      "orientation": "portrait",
       "prompt": "prompts/chalkboard-presenter-9x16.txt",
       "manifest": "manifests/chalkboard-presenter-9x16.json",
-      "bytes": 5148801,
-      "orientation": "portrait",
-      "name": "黑板粉笔 · 人物主导"
+      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/chalkboard-presenter-9x16-resources.zip"
     },
     {
-      "slug": "xycut_001",
-      "file": "xycut_001-resources.zip",
-      "sha256": "766210a2098d57712d567183ff7189e64668c6d5204caafedd202237ed7b966c",
+      "id": "xycut_001",
+      "name": "xycut_001",
+      "orientation": "portrait",
       "prompt": "prompts/xycut_001.txt",
       "manifest": "manifests/xycut_001.json",
-      "bytes": 1285684,
-      "orientation": "portrait",
-      "name": "xycut_001"
+      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/xycut_001-resources.zip"
     },
     {
-      "slug": "xycut_002",
-      "file": "xycut_002-resources.zip",
-      "sha256": "1b6b5e57b9d285a36ba7c14d9d6279398710d31e60c2aeda94c191b39107c2d0",
+      "id": "xycut_002",
+      "name": "xycut_002",
+      "orientation": "portrait",
       "prompt": "prompts/xycut_002.txt",
       "manifest": "manifests/xycut_002.json",
-      "bytes": 1357967,
-      "orientation": "portrait",
-      "name": "xycut_002"
+      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/xycut_002-resources.zip"
     }
   ]
 }

@@ -21,7 +21,13 @@ Skill：https://github.com/dayuanlog/xycut-huabu/tree/main/xycut-huabu-skill
 模板示例台词：当前压缩包没有可提取的台词时间轴；请以本次新音频或文案为准。
 
 当前资源包没有可用示例台词；如果我没有另附新文案、音频或口播视频，请先说明缺少输入，不要假设示例内容。
-执行顺序：下载并解压上面的 GitHub 资源 ZIP；读取模板 JSON、专属规则、工程入口和时间轴；打开本地 HTML 预览；确认预览后再执行 MP4 导出。
+本地执行方式（当前 Agent 具备终端时必须执行）：
+1. 下载并解压上面的 GitHub 资源 ZIP 到独立任务目录，不修改压缩包原文件。
+2. 在 package/project 目录启动本地 HTTP：python -m http.server 8000。禁止直接用 file:// 打开。
+3. 检查 python、node、ffmpeg、ffprobe、Chromium/Chrome/Edge 和 Playwright；缺少 Playwright 时在任务目录安装 playwright，并安装一个 Chromium 浏览器。
+4. 先运行：node skills/xycut-huabu-skill/scripts/render_project.mjs package/project/index.html --probe，确认 READY、END 和画布尺寸。
+5. 打开 http://127.0.0.1:8000/index.html 检查预览；收到确认后运行 render_project.mjs --output output/<模板ID>.mp4 --fps <fps> --width <width> --height <height>。
+6. 如果当前是网页聊天、没有终端或不能运行浏览器/FFmpeg，就返回缺少的工具和可复制命令，不要声称 MP4 已经生成。
 
 本次素材和要求：
 【可选：提供新文案、音频或口播视频；留空时使用资源包示例生成演示】

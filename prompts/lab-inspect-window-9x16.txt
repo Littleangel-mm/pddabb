@@ -3,7 +3,7 @@
 模板：lab-inspect-window-9x16
 视频比例：竖屏
 输出尺寸：1080 × 1920，示例时长：00:42.68
-模板索引：https://raw.githubusercontent.com/dayuanlog/xycut-huabu/main/templates/index.json
+模板索引：https://raw.githubusercontent.com/Littleangel-mm/pddabb/main/templates/index.json
 Skill：https://github.com/dayuanlog/xycut-huabu/tree/main/xycut-huabu-skill
 资源包：https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/lab-inspect-window-9x16-resources.zip
 读取资源包中的模板 JSON、模板指南、工程脚本和媒体；新内容必须按最终 ASR 重新规划，不照搬示例台词、示例时间或示例素材。

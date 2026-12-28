@@ -16,7 +16,8 @@ Skill：https://github.com/dayuanlog/xycut-huabu/tree/main/xycut-huabu-skill
 - `retain-shield` — 尾款护盾：留 5%–10% 验收再结清
 - `sign-checklist` — 签字前 30 秒红线核对清单
 
-模板示例台词：当前压缩包没有可提取的台词时间轴；请以本次新音频或文案为准。
+模板示例台词：压缩包没有提供可复制的台词文本或 ASR 时间轴；发现的媒体：project/assets/preview-mix.m4a、project/assets/voice-aligned.m4a、project/example/rendered.mp4。
+需要示例台词时，先对该媒体执行 ASR 转写并生成时间轴；不要把章节标题当成台词。
 
 当前资源包没有可用示例台词；如果我没有另附新文案、音频或口播视频，请先说明缺少输入，不要假设示例内容。
 本地执行方式（当前 Agent 具备终端时必须执行）：

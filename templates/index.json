@@ -3,7 +3,7 @@
   "repository": "https://github.com/Littleangel-mm/pddabb",
   "release_tag": "template-resources-v1",
   "prompt_version": "short-key-dialogue-v1",
-  "skill": "https://github.com/dayuanlog/xycut-huabu/tree/main/xycut-huabu-skill",
+  "skill": "https://github.com/Littleangel-mm/pddabb/tree/main/skills/Workshop-skill",
   "templates": [
     {
       "id": "ember-report",

@@ -8,7 +8,8 @@ Skill：https://github.com/dayuanlog/xycut-huabu/tree/main/xycut-huabu-skill
 资源包：https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/chaoshan-arc-music-16x9-resources.zip
 读取资源包中的模板 JSON、模板指南、工程脚本和媒体；新内容必须按最终 ASR 重新规划，不照搬示例台词、示例时间或示例素材。
 
-模板示例台词：当前压缩包没有可提取的台词时间轴；请以本次新音频或文案为准。
+模板示例台词：压缩包没有提供可复制的台词文本或 ASR 时间轴；发现的媒体：project/assets/preview-mix.m4a。
+需要示例台词时，先对该媒体执行 ASR 转写并生成时间轴；不要把章节标题当成台词。
 
 当前资源包没有可用示例台词；如果我没有另附新文案、音频或口播视频，请先说明缺少输入，不要假设示例内容。
 本地执行方式（当前 Agent 具备终端时必须执行）：

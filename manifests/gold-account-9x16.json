@@ -1,0 +1,442 @@
+{
+  "id": "gold-account-9x16",
+  "files": [
+    {
+      "path": "agent-context.json",
+      "bytes": 1600,
+      "sha256": "56e5d675af75f018291ac39f1d50135500350dfe2244a3f484a3da2c767235b0",
+      "type": "text"
+    },
+    {
+      "path": "package/canvas-template.json",
+      "bytes": 721,
+      "sha256": "758788c4a65e7282869bf407b8e09e2c1e8585a027207b1226bf6479f81be0e1",
+      "type": "text"
+    },
+    {
+      "path": "package/cover.png",
+      "bytes": 274667,
+      "sha256": "e8b95fbc82db9e0aedba5cacabd9d2ee8e62aff972c0280af4279ea11082d850",
+      "type": "binary"
+    },
+    {
+      "path": "package/project/assets/bold.otf",
+      "bytes": 60952,
+      "sha256": "c5d95917ff6467470675f9fb3d225073af9452e9a830b498b336dab4fdc337ab",
+      "type": "binary"
+    },
+    {
+      "path": "package/project/assets/main-mix.m4a",
+      "bytes": 154593,
+      "sha256": "0c305fb1a5357f38f202f50725077253d64af0ddc01b59f412a17624cd7fcded",
+      "type": "binary"
+    },
+    {
+      "path": "package/project/assets/source-han-sans-cn-思源黑体-LICENSE.txt",
+      "bytes": 4463,
+      "sha256": "f55c2d43dd905011515f5e46ba78d180027e314ef8ccaaf53a9e88fe316767cd",
+      "type": "text"
+    },
+    {
+      "path": "package/project/canvas-plan.js",
+      "bytes": 1431,
+      "sha256": "4e88237a25ca74d0b4f59ef34a2744ce2abe3480a0ba80e6fe1eb3d1c1637316",
+      "type": "text"
+    },
+    {
+      "path": "package/project/canvas-plan.json",
+      "bytes": 2890,
+      "sha256": "d1a321375bb81d782037e6c7170c52b4187114953bd2798f7f1a246b8ed1b59c",
+      "type": "text"
+    },
+    {
+      "path": "package/project/FONT_BUNDLE.json",
+      "bytes": 1469,
+      "sha256": "c042efce9da485697b45f22f8a1756c4bd096c80f61adbb8398ac653eda45cc9",
+      "type": "text"
+    },
+    {
+      "path": "package/project/FONT_SOURCES.json",
+      "bytes": 490,
+      "sha256": "e28548e38bf017e665db786e31958122c89bd4ba7bf41b7c1abf708934abb574",
+      "type": "text"
+    },
+    {
+      "path": "package/project/index.html",
+      "bytes": 1211,
+      "sha256": "8780c0b02f91c9a2977fab7d6accbbc77b69d1393d4e783075460f5bd69ef0fc",
+      "type": "text"
+    },
+    {
+      "path": "package/project/motion.js",
+      "bytes": 7282,
+      "sha256": "9dd1960992b9b7a8cbb9712a3afb416f11de6dc44ff227dfed1be02727158e18",
+      "type": "text"
+    },
+    {
+      "path": "package/project/player.css",
+      "bytes": 2472,
+      "sha256": "1c55dd2fdd3a9f1a0977b57ae03e65e88ff42b05fa61a57c812364e5eb868100",
+      "type": "text"
+    },
+    {
+      "path": "package/project/scene.js",
+      "bytes": 3230,
+      "sha256": "e215aa1e3461de87b41fcb41c543997d029e8856dc6f79aa2a38e8584adebda1",
+      "type": "text"
+    },
+    {
+      "path": "package/project/TEMPLATE_GUIDE.md",
+      "bytes": 1089,
+      "sha256": "e3c601a1e8a8e8938d1dea040a0fbd75a6d4692145f6080a717715f1e78bae88",
+      "type": "text"
+    },
+    {
+      "path": "skills/xycut-huabu-skill/agents/openai.yaml",
+      "bytes": 185,
+      "sha256": "07e7cf5b3c77bee45da61d1a82aa272fe513cafa6b5d5985068475665b261bef",
+      "type": "text"
+    },
+    {
+      "path": "skills/xycut-huabu-skill/assets/preview/viewer-panel.css",
+      "bytes": 952,
+      "sha256": "3e7044f49cc4e386b1f0e307bf5c9c85c068fa6e25b4cf6ee0ff8dd0f5edf72a",
+      "type": "text"
+    },
+    {
+      "path": "skills/xycut-huabu-skill/assets/preview/viewer.css",
+      "bytes": 18774,
+      "sha256": "41390b0be2fb2112cae4698b103c591554960a7708b5d97168710c461c90657c",
+      "type": "text"
+    },
+    {
+      "path": "skills/xycut-huabu-skill/assets/runtime/camera.js",
+      "bytes": 3130,
+      "sha256": "98b9f6ceca91d1d975913be2c2ccb1074e7311a1732158db0f6370cdd625ba5d",
+      "type": "text"
+    },
+    {
+      "path": "skills/xycut-huabu-skill/assets/runtime/modules.js",
+      "bytes": 2085,
+      "sha256": "2041873fa4bc6c59c1a113cbf41063eaa9c7fb630a8211ef9f325acf230de6cf",
+      "type": "text"
+    },
+    {
+      "path": "skills/xycut-huabu-skill/assets/runtime/player.js",
+      "bytes": 11878,
+      "sha256": "3561aa959d1be9431d25d40758e6a7d6e5c392845fed7f8df609a45d628482d9",
+      "type": "text"
+    },
+    {
+      "path": "skills/xycut-huabu-skill/assets/runtime/review.js",
+      "bytes": 8817,
+      "sha256": "22a93d8c3e2583e2c92ec85bf29868dcf83a03ea8d0563543aaea0ef81fdf96f",
+      "type": "text"
+    },
+    {
+      "path": "skills/xycut-huabu-skill/assets/runtime/scene.js",
+      "bytes": 8702,
+      "sha256": "b294341c9308fbe8a7431a4bef153638d889ed7c8da88d034164018da5db104b",
+      "type": "text"
+    },
+    {
+      "path": "skills/xycut-huabu-skill/assets/runtime/subtitles.js",
+      "bytes": 9609,
+      "sha256": "a5da21035fce95702c9b5a3404713f92412bc116f6a2fa8efe8493466b9568bc",
+      "type": "text"
+    },
+    {
+      "path": "skills/xycut-huabu-skill/assets/ui-kit/ANT_DESIGN_LICENSE.txt",
+      "bytes": 1233,
+      "sha256": "1ed3cb5abf8d6668cebf1fa16f8ffe2bfcdc9dc234c3818a64ccf6e6030729d0",
+      "type": "text"
+    },
+    {
+      "path": "skills/xycut-huabu-skill/assets/ui-kit/icons.js",
+      "bytes": 3820,
+      "sha256": "fe263cdc3bae136993365f27050c87a76e2f780f72d33af41009759c7d7f6f86",
+      "type": "text"
+    },
+    {
+      "path": "skills/xycut-huabu-skill/LICENSE",
+      "bytes": 1099,
+      "sha256": "3c50f9cf69b90200b05c2f6f0cbf083df201e98ab5f1d725819490420c9872b2",
+      "type": "text"
+    },
+    {
+      "path": "skills/xycut-huabu-skill/references/canvas-contract.md",
+      "bytes": 4682,
+      "sha256": "e647df45f759e1f4199fa78bc7f0202deadef73cc814f644889a6001c9378057",
+      "type": "text"
+    },
+    {
+      "path": "skills/xycut-huabu-skill/references/common-rules.md",
+      "bytes": 5582,
+      "sha256": "424996028e907c0101f0e5f4d4a2015f12d235b6ba02626269599650f945ea96",
+      "type": "text"
+    },
+    {
+      "path": "skills/xycut-huabu-skill/references/complete-examples.md",
+      "bytes": 381,
+      "sha256": "c23b7d0f251e235f1dfc92152af2cb4133aea616ad74d7eb9c00312e05ca0f39",
+      "type": "text"
+    },
+    {
+      "path": "skills/xycut-huabu-skill/references/environment-routing.md",
+      "bytes": 2791,
+      "sha256": "6bfa433c45f4a70286ec9d5c0fd98d34c0c8cb3a1b0a8c50f3092ff0ba04f11b",
+      "type": "text"
+    },
+    {
+      "path": "skills/xycut-huabu-skill/references/external-resources.md",
+      "bytes": 9066,
+      "sha256": "197a81937589c8f590e275f6169a4c068fcd7e24b7494bb57e50fc7b203341ad",
+      "type": "text"
+    },
+    {
+      "path": "skills/xycut-huabu-skill/references/fonts-and-subsetting.md",
+      "bytes": 2986,
+      "sha256": "201f5bf6e988c8089ca7a30768923d6d14aa0da9ef2ee20d96d0f568fb368d63",
+      "type": "text"
+    },
+    {
+      "path": "skills/xycut-huabu-skill/references/landscape-framing.md",
+      "bytes": 2323,
+      "sha256": "05aeefb9704e8dd9b954e96f96a7f8004a803c7a4ad727e56ad9f8853642fe32",
+      "type": "text"
+    },
+    {
+      "path": "skills/xycut-huabu-skill/references/motion-whiteboard.md",
+      "bytes": 3581,
+      "sha256": "8f7ecfb1bd0e677a6f81b66ae9ad9cc495efd3b3c4bf43003042e9c32c7998cc",
+      "type": "text"
+    },
+    {
+      "path": "skills/xycut-huabu-skill/references/portrait-framing.md",
+      "bytes": 9025,
+      "sha256": "31789e2e2707bc0d519a682f6eb1fff40f5d8371270a3f43898de4fc238d2c4f",
+      "type": "text"
+    },
+    {
+      "path": "skills/xycut-huabu-skill/references/presentation-and-sound.md",
+      "bytes": 8420,
+      "sha256": "5dd525cfbb3bac47934188492660bd2ff7d6dc34833ba34f5421558be08c08d7",
+      "type": "text"
+    },
+    {
+      "path": "skills/xycut-huabu-skill/references/presenter-video.md",
+      "bytes": 7707,
+      "sha256": "6b22cb78475321240435b666000dbd8755e6ab2b39762c85181faa6d348360d4",
+      "type": "text"
+    },
+    {
+      "path": "skills/xycut-huabu-skill/references/project-records.md",
+      "bytes": 3854,
+      "sha256": "0e038222178becb3b430069611c97b9a7dca2cffd5ef9a8fa1882b56694b7741",
+      "type": "text"
+    },
+    {
+      "path": "skills/xycut-huabu-skill/references/requirements.md",
+      "bytes": 9608,
+      "sha256": "d96a4037687358c15b5c91eacc7dabf83fd2dbc158aac38f761ec08b23b19345",
+      "type": "text"
+    },
+    {
+      "path": "skills/xycut-huabu-skill/references/resource-library.md",
+      "bytes": 1292,
+      "sha256": "4ebd8b56e2d623f784269a79bd3222d62a665e507c5f3729601c625b2ce8190d",
+      "type": "text"
+    },
+    {
+      "path": "skills/xycut-huabu-skill/references/series-titles-and-covers.md",
+      "bytes": 6959,
+      "sha256": "3b7ca3085500927ffce01aa5854016743c917e9d790404de93307cf99d696a6a",
+      "type": "text"
+    },
+    {
+      "path": "skills/xycut-huabu-skill/references/speech-integration.md",
+      "bytes": 2323,
+      "sha256": "0e6f91caae787278af483ec4601de84ba7fdc03e21d9388e420a2b957e024e88",
+      "type": "text"
+    },
+    {
+      "path": "skills/xycut-huabu-skill/references/standalone-local-asr.md",
+      "bytes": 4636,
+      "sha256": "eca18cc31d20e212be71bf9e92aecfdba85d0eb25224c20cf00311d6110ab352",
+      "type": "text"
+    },
+    {
+      "path": "skills/xycut-huabu-skill/references/standalone-speech.md",
+      "bytes": 6969,
+      "sha256": "1489500a3b9f6d0ccdfecd3b40c9f7ca4d121fdb32c3184c1a9f163c0c34dd77",
+      "type": "text"
+    },
+    {
+      "path": "skills/xycut-huabu-skill/references/subtitles.md",
+      "bytes": 8661,
+      "sha256": "7833c11f9d7a6887125e003dba4feacaeeb8066ef8174127190765f1513ca601",
+      "type": "text"
+    },
+    {
+      "path": "skills/xycut-huabu-skill/references/template-packaging.md",
+      "bytes": 4405,
+      "sha256": "1bcd969cf94b753ffe50935cf01cdc57385fb00e0c9e0d8579fc35560cb8a98b",
+      "type": "text"
+    },
+    {
+      "path": "skills/xycut-huabu-skill/references/workflow.md",
+      "bytes": 8880,
+      "sha256": "595d357a940fd27e69b22c57761dde9fb4d11843d33bacd13abb685cab41150d",
+      "type": "text"
+    },
+    {
+      "path": "skills/xycut-huabu-skill/scripts/build_srt_from_timestamps.py",
+      "bytes": 14349,
+      "sha256": "068c3eabfde7cc6cbf69b582dc09ebd2481ffd7e319b70fdf6a594808b36a5a2",
+      "type": "text"
+    },
+    {
+      "path": "skills/xycut-huabu-skill/scripts/check_subtitles.mjs",
+      "bytes": 4634,
+      "sha256": "6c324f69580b77d05b0f43189a609568cada82213ffff7112c958f2b4ca1a3be",
+      "type": "text"
+    },
+    {
+      "path": "skills/xycut-huabu-skill/scripts/create_task_workspace.py",
+      "bytes": 1957,
+      "sha256": "ff8def5fe480cca4ed1d4f8e2e909a6eca6e5a3905adbc2cd07377fd7d974ac0",
+      "type": "text"
+    },
+    {
+      "path": "skills/xycut-huabu-skill/scripts/detect_environment.py",
+      "bytes": 5551,
+      "sha256": "9f58a53b8ec7320d2f5470673359d35fe16bf6751b9fd7f8df4825fe12fc8abe",
+      "type": "text"
+    },
+    {
+      "path": "skills/xycut-huabu-skill/scripts/doubao_tts.py",
+      "bytes": 4389,
+      "sha256": "b2bb8dba920ae1c359d4efc7d3643484f0cbb13d471cbe99e2b022133860d43c",
+      "type": "text"
+    },
+    {
+      "path": "skills/xycut-huabu-skill/scripts/download_template.py",
+      "bytes": 8945,
+      "sha256": "3d0eb328931d5fa8b8d82bf4b1d187f33865da65030bd3e40f3917c7f514e3e1",
+      "type": "text"
+    },
+    {
+      "path": "skills/xycut-huabu-skill/scripts/export_canvas_plan.mjs",
+      "bytes": 900,
+      "sha256": "36016cfce5c08b5743c12d7416b3b3d705d28d7408e1c810aed3077e015105e6",
+      "type": "text"
+    },
+    {
+      "path": "skills/xycut-huabu-skill/scripts/local_settings.py",
+      "bytes": 8219,
+      "sha256": "e6c2570423e2ed41d597bb0867bafd18a8147704fb96425aa2e82c908671c67f",
+      "type": "text"
+    },
+    {
+      "path": "skills/xycut-huabu-skill/scripts/mix_bgm.py",
+      "bytes": 8295,
+      "sha256": "194f3e7fd800f01267f7adfac8d0f0fbfb561c9e398fa8b96f9a4c6df4aae623",
+      "type": "text"
+    },
+    {
+      "path": "skills/xycut-huabu-skill/scripts/normalize_timeline.py",
+      "bytes": 8758,
+      "sha256": "811da4d62c75a0e6d38ace1d66a1381f420c294a8318c05a2f1b9076d26d2aad",
+      "type": "text"
+    },
+    {
+      "path": "skills/xycut-huabu-skill/scripts/package_canvas_template.py",
+      "bytes": 7362,
+      "sha256": "896a8942b97343093fe8374b421dff605031e6c0c0fd298a5f8b29c2176915f7",
+      "type": "text"
+    },
+    {
+      "path": "skills/xycut-huabu-skill/scripts/prepare_local_asr.py",
+      "bytes": 5205,
+      "sha256": "0b7779f1c68654e16b8390d04b5a207cf48f6cb54a344be1004a5238089e4e12",
+      "type": "text"
+    },
+    {
+      "path": "skills/xycut-huabu-skill/scripts/probe_media.py",
+      "bytes": 9376,
+      "sha256": "e1fe48bbc98cd8c58e9ad867029bd1ef462289b4fbae80c1e938a5b2267e742e",
+      "type": "text"
+    },
+    {
+      "path": "skills/xycut-huabu-skill/scripts/project.py",
+      "bytes": 8719,
+      "sha256": "cb532200a90fdeb92bf9404d1a697beca5cb927a1dd2b849aade09a7091fba15",
+      "type": "text"
+    },
+    {
+      "path": "skills/xycut-huabu-skill/scripts/render_project.mjs",
+      "bytes": 15813,
+      "sha256": "283e054a020c60a0c8385aefd677255c9933e3d684b83f1742661549e3243aa5",
+      "type": "text"
+    },
+    {
+      "path": "skills/xycut-huabu-skill/scripts/resolve_anchors.py",
+      "bytes": 11052,
+      "sha256": "12ce8e77b1e8c57cc31c586efee21b8d9ad98840341a16c719ed242211b9eb0a",
+      "type": "text"
+    },
+    {
+      "path": "skills/xycut-huabu-skill/scripts/speech.py",
+      "bytes": 19306,
+      "sha256": "6cb4274bf74c1481ce73e5f3023c677caffe0acf0d10dd04d1a1d008a285d458",
+      "type": "text"
+    },
+    {
+      "path": "skills/xycut-huabu-skill/scripts/transcribe_local_asr.py",
+      "bytes": 8581,
+      "sha256": "a4152274d8cda3c9656337ec6c56e3fb7d0e96d9d615e4d8d0e8d57927f599a6",
+      "type": "text"
+    },
+    {
+      "path": "skills/xycut-huabu-skill/scripts/use_canvas_template.py",
+      "bytes": 8586,
+      "sha256": "445fe4eb09149a808492a752da6d69b95e48c980ba82bea29bde9fac0ca7deaf",
+      "type": "text"
+    },
+    {
+      "path": "skills/xycut-huabu-skill/scripts/validate_canvas_plan.py",
+      "bytes": 9264,
+      "sha256": "a303a382d820c08e4a851c8537e42f59dec34f7cd08804d2e3f3cd994d86b3d3",
+      "type": "text"
+    },
+    {
+      "path": "skills/xycut-huabu-skill/scripts/volcengine_asr.py",
+      "bytes": 18409,
+      "sha256": "70173ae94943d1cbf6e2b5661918e3f4bbd08a7278a8c0d8a8d884193fea1fae",
+      "type": "text"
+    },
+    {
+      "path": "skills/xycut-huabu-skill/SKILL.md",
+      "bytes": 6720,
+      "sha256": "4d31cadff694419d6b954681908801509b3c84675e95578be1155400fbdd27bd",
+      "type": "text"
+    },
+    {
+      "path": "skills/xycut-huabu-skill/THIRD_PARTY_NOTICES.md",
+      "bytes": 565,
+      "sha256": "6aeb46725b9fa3e4638b16044b3769eadbd665f1638c5a20bddba2625e9a3d8f",
+      "type": "text"
+    },
+    {
+      "path": "PACKAGE_NOTES.json",
+      "bytes": 156,
+      "sha256": "674d12513016010c78d1860c2097e20217481f36613ca281c7961f4b4efa824e",
+      "type": "text"
+    }
+  ],
+  "source_roles": {
+    "package": "exact files of selected template",
+    "skills": "standalone executable runtime",
+    "reference": "client implementation for reference, not an installed authenticated client"
+  }
+}

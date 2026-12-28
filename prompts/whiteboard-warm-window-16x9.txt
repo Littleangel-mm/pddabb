@@ -18,7 +18,8 @@ Skill：https://github.com/dayuanlog/xycut-huabu/tree/main/xycut-huabu-skill
 - **跨画板纸飞机引导**：`film-flight.js` 仅在开场入画与**跨画板切换**（`prevBoard !== nextBoard`）时触发，避免同画板内部频繁飞行干扰阅读。
 - **封面规范**：竖屏版严格居中于 3:4 安全区；横屏版为 16:9 展示海报（正文 `intro.frames = 0` 直接进入画面）。
 
-模板示例台词：当前压缩包没有可提取的台词时间轴；请以本次新音频或文案为准。
+模板示例台词：压缩包没有提供可复制的台词文本或 ASR 时间轴；发现的媒体：project/assets/presenter-landscape-mix.m4a、project/assets/media/presenter.mp4。
+需要示例台词时，先对该媒体执行 ASR 转写并生成时间轴；不要把章节标题当成台词。
 
 当前资源包没有可用示例台词；如果我没有另附新文案、音频或口播视频，请先说明缺少输入，不要假设示例内容。
 本地执行方式（当前 Agent 具备终端时必须执行）：

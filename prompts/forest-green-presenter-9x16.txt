@@ -1,10 +1,10 @@
-使用 xycut-huabu-skill，参考「森系绿白 · 人物主导」，把我提供的文案、音频或口播视频制作成画布视频。先提供预览，等我确认后再导出 MP4。
+使用 pddabb 仓库内的模板 Skill（skills/xycut-huabu-skill），参考「森系绿白 · 人物主导」，把我提供的文案、音频或口播视频制作成画布视频。先提供预览，等我确认后再导出 MP4。
 
 模板：forest-green-presenter-9x16
 视频比例：竖屏
 输出尺寸：1080 × 1920，示例时长：01:02.32
 模板索引：https://raw.githubusercontent.com/Littleangel-mm/pddabb/main/templates/index.json
-Skill：https://github.com/dayuanlog/xycut-huabu/tree/main/xycut-huabu-skill
+Skill：https://github.com/Littleangel-mm/pddabb/tree/main/skills/xycut-huabu-skill
 资源包：https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/forest-green-presenter-9x16-resources.zip
 读取资源包中的模板 JSON、模板指南、工程脚本和媒体；新内容必须按最终 ASR 重新规划，不照搬示例台词、示例时间或示例素材。
 

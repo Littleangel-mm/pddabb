@@ -6,12 +6,148 @@
   "skill": "https://github.com/dayuanlog/xycut-huabu/tree/main/xycut-huabu-skill",
   "templates": [
     {
+      "id": "ember-report",
+      "name": "赤棕调查 · AI数据核查",
+      "orientation": "portrait",
+      "prompt": "prompts/ember-report.txt",
+      "manifest": "manifests/ember-report.json",
+      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/ember-report-resources.zip"
+    },
+    {
+      "id": "navy-brief",
+      "name": "蓝金速报 · AI招聘观察",
+      "orientation": "portrait",
+      "prompt": "prompts/navy-brief.txt",
+      "manifest": "manifests/navy-brief.json",
+      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/navy-brief-resources.zip"
+    },
+    {
+      "id": "flex-beat",
+      "name": "霓虹双轨 · 勾脚尖100次",
+      "orientation": "portrait",
+      "prompt": "prompts/flex-beat.txt",
+      "manifest": "manifests/flex-beat.json",
+      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/flex-beat-resources.zip"
+    },
+    {
+      "id": "desk-beat",
+      "name": "金色律动 · 工位百鸟朝凤",
+      "orientation": "portrait",
+      "prompt": "prompts/desk-beat.txt",
+      "manifest": "manifests/desk-beat.json",
+      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/desk-beat-resources.zip"
+    },
+    {
+      "id": "orange-demo",
+      "name": "暖橙轻演示 · 小游戏助手",
+      "orientation": "portrait",
+      "prompt": "prompts/orange-demo.txt",
+      "manifest": "manifests/orange-demo.json",
+      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/orange-demo-resources.zip"
+    },
+    {
+      "id": "paper-workflow",
+      "name": "手绘工作流 · AI 写作",
+      "orientation": "landscape",
+      "prompt": "prompts/paper-workflow.txt",
+      "manifest": "manifests/paper-workflow.json",
+      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/paper-workflow-resources.zip"
+    },
+    {
+      "id": "pop-beat",
+      "name": "波普节拍 · 当然可以",
+      "orientation": "landscape",
+      "prompt": "prompts/pop-beat.txt",
+      "manifest": "manifests/pop-beat.json",
+      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/pop-beat-resources.zip"
+    },
+    {
+      "id": "cobalt-story",
+      "name": "钴蓝剪贴 · AI长任务",
+      "orientation": "portrait",
+      "prompt": "prompts/cobalt-story.txt",
+      "manifest": "manifests/cobalt-story.json",
+      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/cobalt-story-resources.zip"
+    },
+    {
+      "id": "tech-news-jump",
+      "name": "蓝紫快讯 · 科技热议",
+      "orientation": "portrait",
+      "prompt": "prompts/tech-news-jump.txt",
+      "manifest": "manifests/tech-news-jump.json",
+      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/tech-news-jump-resources.zip"
+    },
+    {
+      "id": "cobalt-long-task",
+      "name": "钴蓝剪贴 · 长任务",
+      "orientation": "landscape",
+      "prompt": "prompts/cobalt-long-task.txt",
+      "manifest": "manifests/cobalt-long-task.json",
+      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/cobalt-long-task-resources.zip"
+    },
+    {
+      "id": "ai-travel-golden-peak-9x16",
+      "name": "日照金山 · 第十个人",
+      "orientation": "portrait",
+      "prompt": "prompts/ai-travel-golden-peak-9x16.txt",
+      "manifest": "manifests/ai-travel-golden-peak-9x16.json",
+      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/ai-travel-golden-peak-9x16-resources.zip"
+    },
+    {
+      "id": "home-comic-9x16",
+      "name": "装修漫画 · 拖把放哪",
+      "orientation": "portrait",
+      "prompt": "prompts/home-comic-9x16.txt",
+      "manifest": "manifests/home-comic-9x16.json",
+      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/home-comic-9x16-resources.zip"
+    },
+    {
       "id": "kraft-ranking-voice-9x16",
       "name": "从夯到拉排行榜 · 纯配音",
       "orientation": "portrait",
       "prompt": "prompts/kraft-ranking-voice-9x16.txt",
       "manifest": "manifests/kraft-ranking-voice-9x16.json",
       "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/kraft-ranking-voice-9x16-resources.zip"
+    },
+    {
+      "id": "deskdive-tech-demo-9x16",
+      "name": "暗色科技 · 项目推荐",
+      "orientation": "portrait",
+      "prompt": "prompts/deskdive-tech-demo-9x16.txt",
+      "manifest": "manifests/deskdive-tech-demo-9x16.json",
+      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/deskdive-tech-demo-9x16-resources.zip"
+    },
+    {
+      "id": "changsha-arc-music-16x9",
+      "name": "长沙的弧度 · 音乐卡点（横屏）",
+      "orientation": "landscape",
+      "prompt": "prompts/changsha-arc-music-16x9.txt",
+      "manifest": "manifests/changsha-arc-music-16x9.json",
+      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/changsha-arc-music-16x9-resources.zip"
+    },
+    {
+      "id": "chaoshan-arc-music-16x9",
+      "name": "潮汕的弧度 · 音乐卡点（横屏）",
+      "orientation": "landscape",
+      "prompt": "prompts/chaoshan-arc-music-16x9.txt",
+      "manifest": "manifests/chaoshan-arc-music-16x9.json",
+      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/chaoshan-arc-music-16x9-resources.zip"
+    },
+    {
+      "id": "gold-account-9x16",
+      "name": "黑金卡点 · 运营账号",
+      "orientation": "portrait",
+      "prompt": "prompts/gold-account-9x16.txt",
+      "manifest": "manifests/gold-account-9x16.json",
+      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/gold-account-9x16-resources.zip"
+    },
+    {
+      "id": "ink-comic-long-canvas-9x16",
+      "name": "漫画解说 · AI 是错误",
+      "orientation": "portrait",
+      "prompt": "prompts/ink-comic-long-canvas-9x16.txt",
+      "manifest": "manifests/ink-comic-long-canvas-9x16.json",
+      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/ink-comic-long-canvas-9x16-resources.zip"
     },
     {
       "id": "coffee-blue-ranking-voice-9x16",
@@ -820,142 +956,6 @@
       "prompt": "prompts/xycut_002.txt",
       "manifest": "manifests/xycut_002.json",
       "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/xycut_002-resources.zip"
-    },
-    {
-      "id": "ember-report",
-      "name": "赤棕调查 · AI数据核查",
-      "orientation": "portrait",
-      "prompt": "prompts/ember-report.txt",
-      "manifest": "manifests/ember-report.json",
-      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/ember-report-resources.zip"
-    },
-    {
-      "id": "navy-brief",
-      "name": "蓝金速报 · AI招聘观察",
-      "orientation": "portrait",
-      "prompt": "prompts/navy-brief.txt",
-      "manifest": "manifests/navy-brief.json",
-      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/navy-brief-resources.zip"
-    },
-    {
-      "id": "flex-beat",
-      "name": "霓虹双轨 · 勾脚尖100次",
-      "orientation": "portrait",
-      "prompt": "prompts/flex-beat.txt",
-      "manifest": "manifests/flex-beat.json",
-      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/flex-beat-resources.zip"
-    },
-    {
-      "id": "desk-beat",
-      "name": "金色律动 · 工位百鸟朝凤",
-      "orientation": "portrait",
-      "prompt": "prompts/desk-beat.txt",
-      "manifest": "manifests/desk-beat.json",
-      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/desk-beat-resources.zip"
-    },
-    {
-      "id": "orange-demo",
-      "name": "暖橙轻演示 · 小游戏助手",
-      "orientation": "portrait",
-      "prompt": "prompts/orange-demo.txt",
-      "manifest": "manifests/orange-demo.json",
-      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/orange-demo-resources.zip"
-    },
-    {
-      "id": "paper-workflow",
-      "name": "手绘工作流 · AI 写作",
-      "orientation": "landscape",
-      "prompt": "prompts/paper-workflow.txt",
-      "manifest": "manifests/paper-workflow.json",
-      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/paper-workflow-resources.zip"
-    },
-    {
-      "id": "pop-beat",
-      "name": "波普节拍 · 当然可以",
-      "orientation": "landscape",
-      "prompt": "prompts/pop-beat.txt",
-      "manifest": "manifests/pop-beat.json",
-      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/pop-beat-resources.zip"
-    },
-    {
-      "id": "cobalt-story",
-      "name": "钴蓝剪贴 · AI长任务",
-      "orientation": "portrait",
-      "prompt": "prompts/cobalt-story.txt",
-      "manifest": "manifests/cobalt-story.json",
-      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/cobalt-story-resources.zip"
-    },
-    {
-      "id": "tech-news-jump",
-      "name": "蓝紫快讯 · 科技热议",
-      "orientation": "portrait",
-      "prompt": "prompts/tech-news-jump.txt",
-      "manifest": "manifests/tech-news-jump.json",
-      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/tech-news-jump-resources.zip"
-    },
-    {
-      "id": "cobalt-long-task",
-      "name": "钴蓝剪贴 · 长任务",
-      "orientation": "landscape",
-      "prompt": "prompts/cobalt-long-task.txt",
-      "manifest": "manifests/cobalt-long-task.json",
-      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/cobalt-long-task-resources.zip"
-    },
-    {
-      "id": "ai-travel-golden-peak-9x16",
-      "name": "日照金山 · 第十个人",
-      "orientation": "portrait",
-      "prompt": "prompts/ai-travel-golden-peak-9x16.txt",
-      "manifest": "manifests/ai-travel-golden-peak-9x16.json",
-      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/ai-travel-golden-peak-9x16-resources.zip"
-    },
-    {
-      "id": "home-comic-9x16",
-      "name": "装修漫画 · 拖把放哪",
-      "orientation": "portrait",
-      "prompt": "prompts/home-comic-9x16.txt",
-      "manifest": "manifests/home-comic-9x16.json",
-      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/home-comic-9x16-resources.zip"
-    },
-    {
-      "id": "deskdive-tech-demo-9x16",
-      "name": "暗色科技 · 项目推荐",
-      "orientation": "portrait",
-      "prompt": "prompts/deskdive-tech-demo-9x16.txt",
-      "manifest": "manifests/deskdive-tech-demo-9x16.json",
-      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/deskdive-tech-demo-9x16-resources.zip"
-    },
-    {
-      "id": "changsha-arc-music-16x9",
-      "name": "长沙的弧度 · 音乐卡点（横屏）",
-      "orientation": "landscape",
-      "prompt": "prompts/changsha-arc-music-16x9.txt",
-      "manifest": "manifests/changsha-arc-music-16x9.json",
-      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/changsha-arc-music-16x9-resources.zip"
-    },
-    {
-      "id": "chaoshan-arc-music-16x9",
-      "name": "潮汕的弧度 · 音乐卡点（横屏）",
-      "orientation": "landscape",
-      "prompt": "prompts/chaoshan-arc-music-16x9.txt",
-      "manifest": "manifests/chaoshan-arc-music-16x9.json",
-      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/chaoshan-arc-music-16x9-resources.zip"
-    },
-    {
-      "id": "gold-account-9x16",
-      "name": "黑金卡点 · 运营账号",
-      "orientation": "portrait",
-      "prompt": "prompts/gold-account-9x16.txt",
-      "manifest": "manifests/gold-account-9x16.json",
-      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/gold-account-9x16-resources.zip"
-    },
-    {
-      "id": "ink-comic-long-canvas-9x16",
-      "name": "漫画解说 · AI 是错误",
-      "orientation": "portrait",
-      "prompt": "prompts/ink-comic-long-canvas-9x16.txt",
-      "manifest": "manifests/ink-comic-long-canvas-9x16.json",
-      "resources": "https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/ink-comic-long-canvas-9x16-resources.zip"
     }
   ]
 }

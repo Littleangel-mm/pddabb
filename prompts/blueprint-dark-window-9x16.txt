@@ -1,10 +1,10 @@
-使用 pddabb 仓库内的模板 Skill（skills/xycut-huabu-skill），参考「深色蓝图 · 人物小窗」，把我提供的文案、音频或口播视频制作成画布视频。先提供预览，等我确认后再导出 MP4。
+使用 pddabb 仓库内的模板 Skill（skills/Workshop-skill），参考「深色蓝图 · 人物小窗」，把我提供的文案、音频或口播视频制作成画布视频。先提供预览，等我确认后再导出 MP4。
 
 模板：blueprint-dark-window-9x16
 视频比例：竖屏
 输出尺寸：1080 × 1920，示例时长：02:18.65
 模板索引：https://raw.githubusercontent.com/Littleangel-mm/pddabb/main/templates/index.json
-Skill：https://github.com/Littleangel-mm/pddabb/tree/main/skills/xycut-huabu-skill
+Skill：https://github.com/Littleangel-mm/pddabb/tree/main/skills/Workshop-skill
 资源包：https://github.com/Littleangel-mm/pddabb/releases/download/template-resources-v1/blueprint-dark-window-9x16-resources.zip
 读取资源包中的模板 JSON、模板指南、工程脚本和媒体；新内容必须按最终 ASR 重新规划，不照搬示例台词、示例时间或示例素材。
 
@@ -95,7 +95,7 @@ Skill：https://github.com/Littleangel-mm/pddabb/tree/main/skills/xycut-huabu-sk
 1. 下载并解压上面的 GitHub 资源 ZIP 到独立任务目录，不修改压缩包原文件。
 2. 在 package/project 目录启动本地 HTTP：python -m http.server 8000。禁止直接用 file:// 打开。
 3. 检查 python、node、ffmpeg、ffprobe、Chromium/Chrome/Edge 和 Playwright；缺少 Playwright 时在任务目录安装 playwright，并安装一个 Chromium 浏览器。
-4. 先运行：node skills/xycut-huabu-skill/scripts/render_project.mjs package/project/index.html --probe，确认 READY、END 和画布尺寸。
+4. 先运行：node skills/Workshop-skill/scripts/render_project.mjs package/project/index.html --probe，确认 READY、END 和画布尺寸。
 5. 打开 http://127.0.0.1:8000/index.html 检查预览；收到确认后运行 render_project.mjs --output output/<模板ID>.mp4 --fps <fps> --width <width> --height <height>。
 6. 如果当前是网页聊天、没有终端或不能运行浏览器/FFmpeg，就返回缺少的工具和可复制命令，不要声称 MP4 已经生成。
 
